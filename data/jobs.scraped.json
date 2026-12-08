@@ -13320,7 +13320,7 @@
       "design"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -13329,7 +13329,8 @@
     "externalId": "c0b41da0-767e-4640-8afa-f6a98ee6dc7c",
     "summary": "FDM and resin printer fleet operation and maintenance, Slicing, print failure troubleshooting and material handling, Print scheduling, QC and part inspection",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-5-axis-mill-turn-cam-expert-autodesk-fusion-daac54d5-b42f-4cc5-",
@@ -13384,7 +13385,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/259a1131-004b-4537-871a-86dfbf4670a0",
     "externalId": "259a1131-004b-4537-871a-86dfbf4670a0",
-    "summary": "accounting principles, gaap, ifrs, financial statement analysis, auditing, attention to detail, analytical skills, written communication, verbal communication, problem-solving, content annotation, remote collaboration, adaptability, digital collaboration tools, regulatory complia",
+    "summary": "micro1 is engaging Accounting Experts to contribute to an impactful project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -13560,7 +13561,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/d4080820-66c9-48b1-a29a-b8b1752b8e79",
     "externalId": "d4080820-66c9-48b1-a29a-b8b1752b8e79",
-    "summary": "Onboarding: Once you are presented to the hiring manager, onboarding typically takes 24–48 hours before you can start tasking.",
+    "summary": "ChatGPT, Muse, AI agents, Attention to Detail, Following Instructions, Screen Recording, Dots, Mobile",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -13599,7 +13600,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/e0b054b8-2d2c-4635-b316-3da2544abcc4",
     "externalId": "e0b054b8-2d2c-4635-b316-3da2544abcc4",
-    "summary": "Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned.",
+    "summary": "ChatGPT, Muse, AI agents, Attention to Detail, Following Instructions, Screen Recording",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -13618,7 +13619,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/6fc50b18-0fef-4c66-b934-2aa38cc794fa",
     "externalId": "6fc50b18-0fef-4c66-b934-2aa38cc794fa",
-    "summary": "ChatGPT, Muse, AI agents, Attention to Detail, Following Instructions, Screen Recording",
+    "summary": "Onboarding: Within 24–48 hours of being selected, you’ll receive the offer and complete onboarding. You’ll begin tasking as soon as tasks are assigned.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -13930,7 +13931,7 @@
     "posted": "2026-08-03",
     "url": "https://jobs.micro1.ai/post/07d29f55-367b-48a5-a5d8-6f993006d4be",
     "externalId": "07d29f55-367b-48a5-a5d8-6f993006d4be",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "smartphone video recording, device compatibility testing, first-person video capture, following project guidelines, attention to detail",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -14108,7 +14109,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/f65f4c3c-34b6-48bd-96bd-5f274f7dcd09",
     "externalId": "f65f4c3c-34b6-48bd-96bd-5f274f7dcd09",
-    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
+    "summary": "Machine Learning",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -14190,7 +14191,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/ab87db4e-6c29-4eed-afce-c5da671bd6e6",
     "externalId": "ab87db4e-6c29-4eed-afce-c5da671bd6e6",
-    "summary": "micro1 is engaging experienced Architects with strong hands-on expertise in Autodesk Revit, Building Information Modeling (BIM), and construction documentation to support an AI training project for a customer.",
+    "summary": "autodesk revit, building information modeling (bim), construction documentation, architectural detailing, technical writing, attention to detail",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -14209,7 +14210,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/b41b55bc-97ef-473f-ad12-f7434a652fda",
     "externalId": "b41b55bc-97ef-473f-ad12-f7434a652fda",
-    "summary": "micro1 is seeking current or former Army professionals with firsthand combat operations experience to contribute to an AI development project focused on military tactics, operational decision-making, and battlefield scenarios. You'll evaluate AI-generated military content,…",
+    "summary": "army tactics, tactical operations, mission planning, weapons employment, operational decision-making, rules of engagement (roe), law of armed conflict (loac), scenario evaluation, written communication, attention to detail",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -14307,7 +14308,7 @@
     "posted": "2026-09-14",
     "url": "https://jobs.micro1.ai/post/b1316606-46fb-4c3d-a4f9-5a2368e88d70",
     "externalId": "b1316606-46fb-4c3d-a4f9-5a2368e88d70",
-    "summary": "Python, SQL, Data Workflows",
+    "summary": "We’re hiring junior engineers to help scale data ingestion and customer data workflows.",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -14372,7 +14373,7 @@
     "posted": "2026-10-19",
     "url": "https://jobs.micro1.ai/post/7827dcd2-17d7-46a7-8d58-3ef6ff3930f4",
     "externalId": "7827dcd2-17d7-46a7-8d58-3ef6ff3930f4",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "Smartphone, Video Recording, Attention to Detail, Household Tasks",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -14392,7 +14393,7 @@
     "posted": "2026-07-22",
     "url": "https://jobs.micro1.ai/post/0f435bd2-e7f0-4d24-9e32-de34b71c2a97",
     "externalId": "0f435bd2-e7f0-4d24-9e32-de34b71c2a97",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "Smartphone, Video Recording, Attention to Detail, Household Tasks",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -14412,7 +14413,7 @@
     "posted": "2026-10-19",
     "url": "https://jobs.micro1.ai/post/82310fe1-2ad6-4b48-9434-57f2ea679bac",
     "externalId": "82310fe1-2ad6-4b48-9434-57f2ea679bac",
-    "summary": "Brazil, Colombia, Argentina, Peru, Paraguay, Mexico, Ecuador, Honduras, Costa Rica, Chile, Panama, Uruguay",
+    "summary": "Smartphone, Video Recording, Attention to Detail, Household Tasks",
     "countries": {
       "allow": [
         "MX"
@@ -14437,7 +14438,7 @@
     "posted": "2026-08-10",
     "url": "https://jobs.micro1.ai/post/a1ecbac3-a024-4732-bce7-7ac2e447571d",
     "externalId": "a1ecbac3-a024-4732-bce7-7ac2e447571d",
-    "summary": "Brazil, Colombia, Argentina, Peru, Paraguay, Mexico, Ecuador, Honduras, Costa Rica, Chile, Panama, Uruguay",
+    "summary": "Smartphone, Video Recording, Attention to detail",
     "countries": {
       "allow": [
         "MX"
@@ -14462,7 +14463,7 @@
     "posted": "2026-08-10",
     "url": "https://jobs.micro1.ai/post/de83ff2f-bdd2-4862-aff9-7158cd327038",
     "externalId": "de83ff2f-bdd2-4862-aff9-7158cd327038",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "Smartphone, Video Recording, Attention to detail, Household Task",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -14531,7 +14532,7 @@
     "categories": [
       "law"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -14539,7 +14540,7 @@
     "posted": "2026-12-07",
     "url": "https://jobs.micro1.ai/post/4eaceca8-77fd-4953-bab2-4f046c6f8f47",
     "externalId": "4eaceca8-77fd-4953-bab2-4f046c6f8f47",
-    "summary": "You'll need: A JD, a US law license, and recent hands-on practice with legal research and writing. Native or fluent English.",
+    "summary": "Explaining Legal Reasoning to Others, Evidence Synthesis and Case Narrative, Legal Research and Brief Writing, Judgment Under Conflicting Authority, Attention to Detail, Objective Standards for Legal Work",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -14964,7 +14965,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/b0ff1da1-ffb8-4f7e-b3b5-0a05c8d19db4",
     "externalId": "b0ff1da1-ffb8-4f7e-b3b5-0a05c8d19db4",
-    "summary": "micro1 is engaging Biostatisticians to contribute their clinical statistics expertise to a dynamic customer project focused on AI-assisted clinical research. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models…",
+    "summary": "sas, r, cdisc sdtm, cdisc adam, statistical analysis plan (sap) interpretation, survival analysis, mixed models, covariate adjustment, multiplicity control, estimand and missing-data strategies under ich e9(r1), clinical trial data analysis, tables, figures, and listings (tfls) p",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -15127,7 +15128,7 @@
     "posted": "2026-11-30",
     "url": "https://jobs.micro1.ai/post/9e71c046-bf91-4a80-a3a5-084703ed068b",
     "externalId": "9e71c046-bf91-4a80-a3a5-084703ed068b",
-    "summary": "micro1 is engaging CAM Programmers to contribute expertise on a customer’s project, focusing on developing advanced CNC toolpaths and instructional materials for CAM best practices. In this role, you'll apply your expertise to help train next-generation AI systems. Your work…",
+    "summary": "Fusion 360 CAM proficiency, Multi-axis programming, Toolpath strategy & simulation, Attention to detail",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -15189,7 +15190,7 @@
     "posted": "2026-10-01",
     "url": "https://jobs.micro1.ai/post/36e1b1f6-b8bf-4273-a09a-94116a1f4b39",
     "externalId": "36e1b1f6-b8bf-4273-a09a-94116a1f4b39",
-    "summary": "micro1 is engaging 360° Vehicle Navigation Video Recorders equipped with cameras such as the Insta360 or GoPro MAX to contribute to a customer project by capturing immersive, high-quality vehicle-navigation footage. In this role, you’ll apply your expertise to help train…",
+    "summary": "360° Camera Operation, Mounting & Rigging, Video Post-Production, Driving Skills, Quality Assurance, Project/Task Management",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -15248,7 +15249,7 @@
     "posted": "2026-11-18",
     "url": "https://jobs.micro1.ai/post/9a74b7b0-b1c3-4aae-b673-b821f7731daa",
     "externalId": "9a74b7b0-b1c3-4aae-b673-b821f7731daa",
-    "summary": "Grocery, Electronics, Travel, Pricing Strategy, Supplier Negotiation, Demand Forecasting",
+    "summary": "micro1 is engaging Category Managers with expertise in Grocery, Travel, or Electronics to contribute to an impactful customer project. In this role, you’ll apply your commercial expertise to help train next-generation AI systems. Your work will shape how models learn, reason,…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -15267,7 +15268,7 @@
     "posted": "2026-10-20",
     "url": "https://jobs.micro1.ai/post/345daaa5-4cbe-4af3-af6f-4e27382d6d41",
     "externalId": "345daaa5-4cbe-4af3-af6f-4e27382d6d41",
-    "summary": "micro1 is engaging Certified Inpatient Coders to contribute to a customer's project focused on enhancing medical data accuracy and integrity. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
+    "summary": "Inpatient Coding, Inpatient Records, ICD-10, CIC, CPC, AAPC, CPT",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -15286,7 +15287,7 @@
     "posted": "2026-10-27",
     "url": "https://jobs.micro1.ai/post/8e9b3e88-5bdc-4bbd-92bb-09a5a36b4e40",
     "externalId": "8e9b3e88-5bdc-4bbd-92bb-09a5a36b4e40",
-    "summary": "micro1 is engaging Inpatient Coding Specialists (CCS / CIC certified) to contribute their expertise to a dynamic project for a valued customer. In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason,…",
+    "summary": "Inpatient Coding, Inpatient Records, ICD-10, CIC, CPC, AAPC, CPT",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -15454,7 +15455,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/8fcb7a1b-6c06-4a7f-98e1-e89199ab0f3a",
     "externalId": "8fcb7a1b-6c06-4a7f-98e1-e89199ab0f3a",
-    "summary": "clinical expertise, medical content review, evidence-based practice, ai model evaluation, clinical case creation, diagnostic reasoning assessment, treatment recommendation evaluation, identifying clinical inaccuracies, structured feedback, patient care, medical documentation, cli",
+    "summary": "micro1 is expanding its network of clinical and healthcare professionals interested in applying their expertise to AI training and evaluation projects.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -15511,7 +15512,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/04913ef6-b5c6-4183-bb22-1ebafe138c35",
     "externalId": "04913ef6-b5c6-4183-bb22-1ebafe138c35",
-    "summary": "micro1 is engaging Clinical Publications Authors to participate in a customer’s project focused on developing advanced AI-assisted tools for medical and scientific writing. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
+    "summary": "medical writing, scientific publication authoring, peer-reviewed manuscript preparation, publication guidelines (icmje, gpp3/gpp2022, consort), journal submission workflows, clinical data interpretation, data verification, structured feedback writing, publication ethics (equator ",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -15572,7 +15573,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/ac026e57-ebd1-4787-8933-864b6b966d57",
     "externalId": "ac026e57-ebd1-4787-8933-864b6b966d57",
-    "summary": "micro1 is engaging Clinician (Oncology / Hematology)s to contribute to a customer’s project at the forefront of AI in healthcare. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "clinical oncology, clinical hematology, clinical trial evaluation, ctcae grading, recist, lugano criteria, imwg criteria, iwcll criteria, eln criteria, outcome endpoint analysis (orr, dor, pfs, os, mrd), dose escalation assessment, adverse event grading and attribution, regulator",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -15663,7 +15664,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 70,
     "payMax": 130,
@@ -15672,7 +15673,8 @@
     "externalId": "78470ecc-df82-45fc-9d4f-f0a3d5600f60",
     "summary": "micro1 is engaging Combat Arms & Targeting subject-matter experts to support a cutting-edge project for a defense-focused customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-commercial-attorney-076f4149-4798-4082-b157-d35d179a869f",
@@ -15689,7 +15691,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/076f4149-4798-4082-b157-d35d179a869f",
     "externalId": "076f4149-4798-4082-b157-d35d179a869f",
-    "summary": "Contract Drafting, Technology Transactions, Contract Negotiation, Contract Redlining",
+    "summary": "micro1 is engaging Commercial Attorneys to contribute to a confidential project at the intersection of law and AI. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -15708,7 +15710,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/4ca71b0f-b902-4afd-9f5e-9420e73371d6",
     "externalId": "4ca71b0f-b902-4afd-9f5e-9420e73371d6",
-    "summary": "professional written english, corporate communications, graphic design, content marketing, public relations, presentation design, information design, client deliverable review, messaging evaluation, feedback delivery, visual storytelling, audience analysis, attention to detail",
+    "summary": "We are looking for experienced Communications, Marketing, Public Relations, and Graphic Design professionals to review AI-generated documents, spreadsheets, and presentations.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -15757,7 +15759,7 @@
     "categories": [
       "tech"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 45,
@@ -15765,7 +15767,7 @@
     "posted": "2026-11-10",
     "url": "https://jobs.micro1.ai/post/c2ef0570-eaca-4e94-9480-85ddb4962a0f",
     "externalId": "c2ef0570-eaca-4e94-9480-85ddb4962a0f",
-    "summary": "You’ll create Reinforcement Learning Environments that test a model’s ability to solve hard algorithmic problems. Each task means writing an original problem that doesn’t exist on any online judge, a correct reference solution, and a test suite strong enough that a wrong…",
+    "summary": "Basics C++, C++, Competitive Programming, CodeForces Handle, Open Source Contributions",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -15803,7 +15805,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/ef804d87-812e-4f58-ab40-768af005ae11",
     "externalId": "ef804d87-812e-4f58-ab40-768af005ae11",
-    "summary": "ML Engineering, Data Science, Mathematics, Coding",
+    "summary": "Schedule: Flexible-you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -15913,7 +15915,7 @@
     "categories": [
       "medicine"
     ],
-    "english": "unknown",
+    "english": "fluent",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 60,
@@ -15922,7 +15924,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/d3577355-f4c1-4efa-853e-a87063455423",
     "externalId": "d3577355-f4c1-4efa-853e-a87063455423",
-    "summary": "PhD, Neuroscience, Neural coding, spiking neural networks, postdoctoral researcher, Python, MATLAB, PyTorch",
+    "summary": "You'll need: Recent hands-on research or work in computational neuroscience, with real coding experience (Python or MATLAB).",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -16018,7 +16020,7 @@
     "posted": "2026-09-23",
     "url": "https://jobs.micro1.ai/post/482ee7a8-ec42-4dd7-9b90-1f3186fcb0ef",
     "externalId": "482ee7a8-ec42-4dd7-9b90-1f3186fcb0ef",
-    "summary": "Contract Redlining, Contract Drafting, Contract Negotiation, MSAs, DPAs, NDAs",
+    "summary": "Job Summary: We are seeking seasoned Contract Attorneys for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -16037,7 +16039,7 @@
     "posted": "2026-08-13",
     "url": "https://jobs.micro1.ai/post/d866e9e9-6de8-41f1-8d33-77616b95b099",
     "externalId": "d866e9e9-6de8-41f1-8d33-77616b95b099",
-    "summary": "Contract Drafting, Redlining, Contract Negotiation, Contract Review",
+    "summary": "Job Summary: We are seeking seasoned Contract Attorneys for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -16076,7 +16078,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/d01b226a-f47e-4c65-b4ef-4245b4d4ea37",
     "externalId": "d01b226a-f47e-4c65-b4ef-4245b4d4ea37",
-    "summary": "Contract Drafting, Technology Transactions, Contract Negotiation, Contract Redlining",
+    "summary": "micro1 is engaging Contracts Attorneys to contribute to a confidential project at the intersection of law and AI. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -16236,7 +16238,7 @@
     "posted": "2026-12-06",
     "url": "https://jobs.micro1.ai/post/1dbbf244-6499-4ad8-8472-7063034bcd61",
     "externalId": "1dbbf244-6499-4ad8-8472-7063034bcd61",
-    "summary": "Job Summary: In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your creative and professional judgment…",
+    "summary": "creative judgment, portfolio development, written and verbal communication, feedback and critique, ai tools for creative workflows",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -16255,7 +16257,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/aa0a329a-78e1-4568-bd38-ffe18faec3fa",
     "externalId": "aa0a329a-78e1-4568-bd38-ffe18faec3fa",
-    "summary": "critical care medicine, mechanical ventilation management, hemodynamic monitoring, clinical guideline adherence, clinical documentation, diagnostic reasoning, medical data review, evidence-based practice, remote collaboration, written and verbal communication",
+    "summary": "micro1 is engaging Critical Care Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -16274,7 +16276,7 @@
     "posted": "2026-11-20",
     "url": "https://jobs.micro1.ai/post/76b0e621-b4f4-4fa4-bd7b-c4fe96f96610",
     "externalId": "76b0e621-b4f4-4fa4-bd7b-c4fe96f96610",
-    "summary": "CUDA, C++, GLSL, WebGPU",
+    "summary": "micro1 is engaging CUDA Engineering Experts to contribute to a cutting-edge customer project focused on GPU kernel optimization in collaboration with a leading AI lab. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -16293,7 +16295,7 @@
     "posted": "2026-11-18",
     "url": "https://jobs.micro1.ai/post/06058dd9-0415-4c0d-a638-9f359cbe8d76",
     "externalId": "06058dd9-0415-4c0d-a638-9f359cbe8d76",
-    "summary": "Shopping QA, Concierge Services, Product Discovery",
+    "summary": "micro1 is engaging Customer Experience (CX) Specialists to contribute expertise in Shopping QA, Concierge Services, and Product Discovery for a customer-facing project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -16415,6 +16417,25 @@
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-11-30",
     "closedAt": "2026-12-08"
+  },
+  {
+    "id": "micro1-data-annotator-ed7e3327-b2bb-4cc5-8cd1-150b1399bd29",
+    "platform": "micro1",
+    "title": "Data Annotator",
+    "categories": [
+      "general"
+    ],
+    "english": "unknown",
+    "status": "open",
+    "source": "micro1-portal",
+    "payMin": 6,
+    "payMax": 10,
+    "posted": "2026-07-27",
+    "url": "https://jobs.micro1.ai/post/ed7e3327-b2bb-4cc5-8cd1-150b1399bd29",
+    "externalId": "ed7e3327-b2bb-4cc5-8cd1-150b1399bd29",
+    "summary": "Data annotation, Attention to detail",
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
   },
   {
     "id": "micro1-data-privacy-analyst-8f201c75-ddff-42d1-93a6-c88bb330b7cf",
@@ -16567,7 +16588,7 @@
     "posted": "2026-04-21",
     "url": "https://jobs.micro1.ai/post/204600bf-1abe-4ab0-a474-cd2264999149",
     "externalId": "204600bf-1abe-4ab0-a474-cd2264999149",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "Video Capturing, IMU (Inertial Measurement Unit), Attention to Detail",
     "countries": {
       "allow": [
         "US"
@@ -16591,7 +16612,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/7feee246-52db-48df-880c-58a87bbc9c65",
     "externalId": "7feee246-52db-48df-880c-58a87bbc9c65",
-    "summary": "micro1 is seeking experienced civilian defense analysts to contribute to an AI development project focused on military operations, armed conflict, and defense-related decision-making.You'll evaluate AI-generated military scenarios, identify factual or analytical inaccuracies,…",
+    "summary": "military operations analysis, defense research, conflict analysis, operational planning, international humanitarian law (ihl), rules of engagement (roe), analytical reasoning, written communication, scenario evaluation, attention to detail",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -16687,7 +16708,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/7a9a3982-00c0-4dbf-9d7d-14fb9d83b103",
     "externalId": "7a9a3982-00c0-4dbf-9d7d-14fb9d83b103",
-    "summary": "ISDA's, Derivatives, Contract Negotiation, Contract Redlining, Contract Drafting",
+    "summary": "Job Summary: We are seeking seasoned Derivatives Counsels for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those with deep…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -16706,7 +16727,7 @@
     "posted": "2026-10-01",
     "url": "https://jobs.micro1.ai/post/ca43d8de-7ded-4a6d-a8e1-bfc294d42914",
     "externalId": "ca43d8de-7ded-4a6d-a8e1-bfc294d42914",
-    "summary": "ISDAs, Derivatives, Contract Negotiation, Contract Redlining, Contract Drafting",
+    "summary": "Job Summary: We are seeking seasoned Derivatives Counsels for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those with deep…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -16725,7 +16746,7 @@
     "posted": "2026-11-29",
     "url": "https://jobs.micro1.ai/post/226c173d-5c47-48ae-9fe2-5c5d65261f95",
     "externalId": "226c173d-5c47-48ae-9fe2-5c5d65261f95",
-    "summary": "micro1 is engaging Dermatologists to take part in a project for a healthcare technology customer. In this role, you'll use your expertise to help train next-generation AI systems. You'll review AI-generated data about dermatology and give expert feedback, making sure outputs…",
+    "summary": "Dermatology, Clinical data review, Evidence-based medicine, Written communication, Verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -16820,7 +16841,7 @@
       "science"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 50,
     "payMax": 100,
@@ -16829,7 +16850,8 @@
     "externalId": "e51a861c-6900-4fc8-ae07-507a47956698",
     "summary": "GD&T and first-article inspection, 3D scanning and inspection software, CMM measurement and uncertainty analysis, Dimensional Metrology expertise",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-directional-surveyor-drilling-engineer-magnetic-single-shot-and",
@@ -16839,7 +16861,7 @@
       "design"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -16848,7 +16870,8 @@
     "externalId": "f22372de-ebdc-4720-ad91-2949810127e9",
     "summary": "Magnetic single-shot and multi-shot survey film reading, Wellbore survey QC and calculation (declination - interference - closure), Directional drilling fundamentals",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-distinguished-researcher-research-program-e907f607-30db-415a-9d",
@@ -17057,7 +17080,7 @@
       "science"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 60,
     "payMax": 100,
@@ -17066,7 +17089,8 @@
     "externalId": "5dfa53a7-178c-4554-87f7-fe9222bee2e1",
     "summary": "X-ray inspection of area-array solder joints, Reflow process, Solder defect root cause, Counterfeit electronic component screening",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-electronics-engineer-designspark-pcb-specialist-778a5a12-8b98-4",
@@ -17104,7 +17128,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/906b9e01-1234-48ce-a089-1917b67fdaef",
     "externalId": "906b9e01-1234-48ce-a089-1917b67fdaef",
-    "summary": "micro1 is engaging Electronics Sales Associates to contribute to a customer's project focused on advancing AI technologies. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
+    "summary": "Communication, Customer Service, Product Recommendations, Consumer Electronics, Tech Troubleshooting",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -17163,7 +17187,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/3d7c88d3-4730-42a8-9f40-a1bdf3803318",
     "externalId": "3d7c88d3-4730-42a8-9f40-a1bdf3803318",
-    "summary": "elevator controller schematics and relay logic, hoistway door and safety circuits, hydraulic elevator circuits, fault diagnosis from logs and photos, service reports",
+    "summary": "micro1 is engaging Elevator and Escalator Adjusters to contribute expert guidance on a customer’s technical project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -17175,7 +17199,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -17184,7 +17208,8 @@
     "externalId": "b1aa4a8e-44fe-4439-8620-3a168138ccdc",
     "summary": "Controller troubleshooting from straight-line wiring diagrams, ASME A17.1 code and safety circuits, Adjusting and testing (hydraulic and traction)",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-emergency-medicine-physician-87b7c0e5-84ca-4d0f-aa7f-db24abf3bb",
@@ -17201,7 +17226,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20",
     "externalId": "87b7c0e5-84ca-4d0f-aa7f-db24abf3bb20",
-    "summary": "micro1 is engaging Emergency Medicine Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical judgment to help train next-generation AI systems. You'll review AI responses to real-world medical requests from clinicians…",
+    "summary": "emergency medicine, acute care assessment, clinical decision-making, medical information evaluation, analytical skills, attention to detail, clear written communication, ai training feedback, medical content review",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -17258,7 +17283,7 @@
     "posted": "2026-11-29",
     "url": "https://jobs.micro1.ai/post/63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab",
     "externalId": "63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab",
-    "summary": "micro1 is engaging Endocrinologists to take part in a project for a healthcare technology customer. In this role, you'll use your expertise to help train next-generation AI systems. You'll review AI-generated data about endocrinology and give expert feedback, making sure…",
+    "summary": "Endocrinology, Clinical data review, Evidence-based medicine, Written communication, Verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -17378,7 +17403,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/b6d7fe1e-a497-44cc-8127-710cc96c1cc2",
     "externalId": "b6d7fe1e-a497-44cc-8127-710cc96c1cc2",
-    "summary": "micro1 is engaging English Language Experts (Australia & New Zealand) to contribute to a dynamic linguistic project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
+    "summary": "Australian English, New Zealand English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17390,7 +17415,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 20,
@@ -17398,7 +17423,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/8f706310-56b8-4dec-acac-8101def703ab",
     "externalId": "8f706310-56b8-4dec-acac-8101def703ab",
-    "summary": "micro1 is engaging English Language Experts (Canada) to contribute to a customer's audio annotation project focused on Canadian English. In this role, you'll apply your expertise to help train next-generation AI systems. This engagement is ideal for those with extensive…",
+    "summary": "Canadian English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17410,7 +17435,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 20,
@@ -17418,7 +17443,7 @@
     "posted": "2026-11-13",
     "url": "https://jobs.micro1.ai/post/df76c277-0561-43be-8df3-b252cf468d92",
     "externalId": "df76c277-0561-43be-8df3-b252cf468d92",
-    "summary": "micro1 is engaging English Language Experts (Great Britain) to contribute to a customer's innovative audio annotation initiative focused on British English. In this role, you'll apply your expertise to help train next-generation AI systems. This opportunity emphasizes the…",
+    "summary": "British English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17430,7 +17455,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 15,
@@ -17438,7 +17463,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/d092dbbf-f5e8-4fe7-8372-fdce57e183f4",
     "externalId": "d092dbbf-f5e8-4fe7-8372-fdce57e183f4",
-    "summary": "micro1 is engaging English Language Experts (India) to contribute linguistic and cultural expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "Indian English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17458,7 +17483,7 @@
     "posted": "2026-11-13",
     "url": "https://jobs.micro1.ai/post/7f7715e0-d3ca-4518-8f1a-2b922fa7ecc8",
     "externalId": "7f7715e0-d3ca-4518-8f1a-2b922fa7ecc8",
-    "summary": "micro1 is engaging English Language Experts (Ireland) to participate in a specialized audio annotation project centered on Irish English for a customer initiative. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
+    "summary": "Irish English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17470,7 +17495,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 15,
@@ -17478,7 +17503,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/c2ec9f9e-295f-4d28-97c1-718d98167faa",
     "externalId": "c2ec9f9e-295f-4d28-97c1-718d98167faa",
-    "summary": "micro1 is engaging English Language Experts (Nigeria) to contribute to an impactful customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
+    "summary": "Nigerian English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17490,7 +17515,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 20,
@@ -17498,7 +17523,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/8b528fff-055b-47ca-8cdc-184739ba9699",
     "externalId": "8b528fff-055b-47ca-8cdc-184739ba9699",
-    "summary": "micro1 is engaging English Language Experts (Philippines) to contribute to an impactful customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
+    "summary": "Filipino English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17510,7 +17535,7 @@
       "audio",
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 20,
@@ -17518,7 +17543,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/ec03eb79-d9bd-49f3-a84b-c8a0f2a004cf",
     "externalId": "ec03eb79-d9bd-49f3-a84b-c8a0f2a004cf",
-    "summary": "micro1 is engaging English Language Experts (South Africa) to participate in a specialized audio annotation project for a customer, with a focus on the richness and diversity of South African English. In this role, you'll apply your expertise to help train next-generation AI…",
+    "summary": "South African English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17538,7 +17563,7 @@
     "posted": "2026-11-13",
     "url": "https://jobs.micro1.ai/post/182d7d1f-0eaf-40bc-bb55-6d5c98272e1f",
     "externalId": "182d7d1f-0eaf-40bc-bb55-6d5c98272e1f",
-    "summary": "micro1 is engaging English Language Experts (United States) to contribute to a specialized audio annotation project focused on American English. In this role, you'll apply your expertise to help train next-generation AI systems. Contributors will work with diverse…",
+    "summary": "American English, Dialect, Linguistics, Transcription, English Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -17623,7 +17648,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/1372af5c-e0d5-482d-ae96-72b845194268",
     "externalId": "1372af5c-e0d5-482d-ae96-72b845194268",
-    "summary": "micro1 is engaging Equity & Credit Research Experts to participate in a dynamic project for one of its customers. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
+    "summary": "financial analysis, equity research, credit research, financial modeling, credit risk evaluation, investment research, sector-specific market analysis, valuation methodologies, professional writing, verbal communication, bloomberg, factset, s&p capital iq, report drafting and rev",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -17700,7 +17725,7 @@
     "posted": "2026-11-18",
     "url": "https://jobs.micro1.ai/post/90902472-c9d4-4726-bb0b-a82135b1e5ba",
     "externalId": "90902472-c9d4-4726-bb0b-a82135b1e5ba",
-    "summary": "Microsoft PowerPoint, Slide Reconstruction, Presentation Design, Data Visualization, Visual Storytelling, Content Editing, Critical Thinking, Attenton to Detail, Written Communication, Sales, GTM, Consulting",
+    "summary": "micro1 is engaging an Executive Presentation Strategy Expert (Business & Technical) to contribute to a client-facing project focused on executive-level presentation review and enhancement.",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -17980,7 +18005,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/0e96e70f-4be0-4ee3-8ee5-21d028e2d8bc",
     "externalId": "0e96e70f-4be0-4ee3-8ee5-21d028e2d8bc",
-    "summary": "federal civil litigation, motion drafting, legal research, persuasive legal writing, legal analysis, editing and proofreading, evaluating legal arguments, attention to detail, judgment and reasoning, creating evaluation criteria, developing legal assignments",
+    "summary": "micro1 is engaging experienced Federal Civil Litigation Attorneys to contribute their legal expertise to a cutting-edge AI research initiative. In this role, you'll help improve how next-generation AI systems draft, evaluate, and refine legal arguments and court motions.…",
     "countries": {
       "allow": [
         "US"
@@ -18324,7 +18349,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/cdafb4c2-3b48-40ec-98a0-7be60150a82c",
     "externalId": "cdafb4c2-3b48-40ec-98a0-7be60150a82c",
-    "summary": "Federal Contracting, Contract Negotiation, Pre-Award and Post-Award Procedures, GS-1102, Procurement, Proposal Evaluation",
+    "summary": "Commitment: 12-15 hours per week, flexible around your schedule, part-time, project-based",
     "countries": {
       "allow": [
         "US"
@@ -18470,7 +18495,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/761ff1a6-68bf-4e45-8047-41f475c66823",
     "externalId": "761ff1a6-68bf-4e45-8047-41f475c66823",
-    "summary": "micro1 is seeking current or former military Fighter Pilots and Weapons Systems Officers (WSOs) to contribute to an AI development project focused on military operations and decision-making. You'll use your operational experience to evaluate AI-generated military scenarios,…",
+    "summary": "military aviation tactics, mission planning, weapons systems expertise, combat operations assessment, tactical decision-making, rules of engagement knowledge, clear written communication, operational mission experience, attention to detail, analytical reasoning",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -18481,7 +18506,7 @@
     "categories": [
       "business"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 40,
@@ -18489,7 +18514,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/00ad74df-491a-4327-a38c-5dc7d484ad77",
     "externalId": "00ad74df-491a-4327-a38c-5dc7d484ad77",
-    "summary": "micro1 is engaging experienced finance and accounting practitioners to design the tasks that measure what AI systems can actually do. Your domain knowledge is what matters here — no prior AI experience required.",
+    "summary": "Turning Real Finance Work Into a Defined Task, Objective Grading Criteria, Reconciliation and Error Diagnosis, Judgment in Reporting and Analysis, Working Across Documents, AI training",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -18703,7 +18728,7 @@
     "posted": "2026-11-26",
     "url": "https://jobs.micro1.ai/post/83bbbcf2-f61d-474f-afdc-f9b7168d0ba2",
     "externalId": "83bbbcf2-f61d-474f-afdc-f9b7168d0ba2",
-    "summary": "micro1 is engaging Formulation Scientists (Consumer & Household Products) to contribute to a customer's project focused on the innovative development of consumer and household cleaning solutions. In this role, you'll apply your expertise to help train next-generation AI…",
+    "summary": "formulation development, chemical engineering, technical writing, regulatory compliance (consumer products), remote collaboration, household cleaning product expertise, analytical skills, problem-solving, ingredient compatibility assessment, product performance evaluation",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -18761,7 +18786,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/15583619-1c91-4492-9a18-3fc0f8d1d654",
     "externalId": "15583619-1c91-4492-9a18-3fc0f8d1d654",
-    "summary": "freight damage claim adjudication (Carmack - OS&D), bill of lading and freight bill review, palletized load photo evidence, concealed damage and salvage, written determinations",
+    "summary": "micro1 is engaging Freight Damage Claims Examiners to contribute expertise to a specialized customer project focused on adjudicating freight damage claims in the logistics sector. In this role, you'll apply your expertise to help train next-generation AI systems. Your work…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -18773,7 +18798,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -18782,7 +18807,8 @@
     "externalId": "b295d05c-2ece-4417-b356-9db87892a37a",
     "summary": "AAR Field Manual and Office Manual (repair rules and billing), FRA Part 215 and repair documentation, Freight car component inspection and repair",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-french-bilingual-expert-6ff0ce32-fade-4377-bdd3-8c3879635728",
@@ -18865,7 +18891,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/ddcdd544-5643-4cbf-8b01-08a083d4ec36",
     "externalId": "ddcdd544-5643-4cbf-8b01-08a083d4ec36",
-    "summary": "micro1 is engaging French Language Experts (France) to contribute to a customer’s audio annotation project focused on French as spoken in France. In this role, you’ll apply your expertise to help train next-generation AI systems. This engagement is ideal for those with…",
+    "summary": "French, Dialect, Linguistics, Transcription, French Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -19017,7 +19043,7 @@
     "categories": [
       "law"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 75,
@@ -19025,7 +19051,7 @@
     "posted": "2026-11-27",
     "url": "https://jobs.micro1.ai/post/396c070a-ef59-40a1-a540-267475b605f3",
     "externalId": "396c070a-ef59-40a1-a540-267475b605f3",
-    "summary": "We are seeking seasoned in-house General Counsels for a part-time role at the forefront of legal AI. This opportunity is for experienced lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
+    "summary": "Contract Drafting, Contract Redlining, Contract Negotiation, NDA's, MSA's, DPA's",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -19064,7 +19090,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/b31e4d98-1102-466e-af00-6b8250b01e94",
     "externalId": "b31e4d98-1102-466e-af00-6b8250b01e94",
-    "summary": "general surgery, clinical reasoning, surgical decision-making, preoperative and postoperative care, surgical complication management, medical content review, evidence-based medicine, clinical documentation, medical guidelines interpretation, digital collaboration tools, peer revi",
+    "summary": "micro1 is engaging General Surgeons to take part in a project for a healthcare technology customer. In this role, you'll use your clinical and surgical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -19381,7 +19407,7 @@
       "design"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 21,
     "payMax": 45,
@@ -19395,6 +19421,27 @@
       ]
     },
     "firstSeen": "2026-11-23",
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
+  },
+  {
+    "id": "micro1-generalist-ai-trainer-visual-evaluator-e4103061-f0e7-49a2-8fb2-",
+    "platform": "micro1",
+    "title": "Generalist AI trainer (Visual Evaluator)",
+    "categories": [
+      "general",
+      "design"
+    ],
+    "english": "written",
+    "status": "open",
+    "source": "micro1-portal",
+    "payMin": 21,
+    "payMax": 45,
+    "posted": "2026-11-17",
+    "url": "https://jobs.micro1.ai/post/e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
+    "externalId": "e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
+    "summary": "micro1 is looking for detail-oriented Visual Content Evaluators to support an AI image evaluation project. In this role, you'll compare original images with AI-generated versions, identify visual errors, and provide clear, detailed feedback to help improve AI image quality.",
+    "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
   {
@@ -19514,7 +19561,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/00a066e3-4f9b-4a43-896e-403a76c49c6d",
     "externalId": "00a066e3-4f9b-4a43-896e-403a76c49c6d",
-    "summary": "micro1 is engaging Geriatric Medicine Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback,…",
+    "summary": "geriatric medicine, comprehensive geriatric assessment, medication management, clinical reasoning, written and verbal communication",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -19595,7 +19642,7 @@
     "posted": "2026-12-07",
     "url": "https://jobs.micro1.ai/post/5039b01e-5774-4f66-988f-3964c27b8d2d",
     "externalId": "5039b01e-5774-4f66-988f-3964c27b8d2d",
-    "summary": "micro1 is engaging Gmail & Google Calendar AI Assistant Evaluators to collaborate on a customer-driven project enhancing AI assistant quality through real-world task evaluation. In this role, you'll use your everyday experience managing your digital life — email, calendars,…",
+    "summary": "Gmail, Google Calendar, AI Usage, Scheduling, Emails, Google Meetings",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -19634,7 +19681,7 @@
     "posted": "2026-11-02",
     "url": "https://jobs.micro1.ai/post/fc778864-9bfa-4750-95da-4859df2e8caf",
     "externalId": "fc778864-9bfa-4750-95da-4859df2e8caf",
-    "summary": "micro1 is engaging Godot Game Developers to participate in a dynamic project for a valued customer, focusing on crafting engaging interactive experiences using the Godot engine. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
+    "summary": "godot engine, gdscript, c#, gameplay systems design, scene management, asset integration, visual scripting, game debugging, code review, performance optimization, playtesting, documentation, written communication, problem-solving, mentorship",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -19673,7 +19720,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/665d222c-f943-4911-8608-dea35f71693b",
     "externalId": "665d222c-f943-4911-8608-dea35f71693b",
-    "summary": "Commitment: 12-15 hours per week, flexible around your schedule, part-time, project-based",
+    "summary": "Government, Public Sector, Public Administration, Government Contracting, Policy Compliance, Program Management, Program Analysis, Federal Government, State Government, Local Government, Civil Service, Federal Contractor, Veteran, Military, DoD, Government Contractor, FAR, 2 CFR ",
     "countries": {
       "allow": [
         "US"
@@ -19697,7 +19744,7 @@
     "posted": "2026-11-20",
     "url": "https://jobs.micro1.ai/post/32f53086-51ef-4e17-8865-0b8f0bf8a6fa",
     "externalId": "32f53086-51ef-4e17-8865-0b8f0bf8a6fa",
-    "summary": "CUDA, WebGPU, GLSL, C++",
+    "summary": "In this role, you will apply your expertise as a GPU programmer to design GPU related tasks to train LLMs, focusing on performance and architecture.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -19775,7 +19822,7 @@
     "posted": "2026-08-20",
     "url": "https://jobs.micro1.ai/post/15313f3d-5600-4d96-b45f-b8dfafbee976",
     "externalId": "15313f3d-5600-4d96-b45f-b8dfafbee976",
-    "summary": "Localização: Remoto – profissionais baseados na América Latina e no Caribe. Países elegíveis incluem:",
+    "summary": "Captura de Vídeo, Atenção a Detalhes, Taréfas Domésticas",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -19813,7 +19860,7 @@
     "posted": "2026-07-15",
     "url": "https://jobs.micro1.ai/post/6a56a90b-6a8b-4f88-863e-378f334cb06d",
     "externalId": "6a56a90b-6a8b-4f88-863e-378f334cb06d",
-    "summary": "Localização: Remoto – profissionais baseados na América Latina e no Caribe. Países elegíveis incluem:",
+    "summary": "Captura de Video, Atenção a Detalhes, Taréficas Domésticas",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -19832,7 +19879,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/c7a39a1c-3daf-4d73-991d-e5da6f6fd9ec",
     "externalId": "c7a39a1c-3daf-4d73-991d-e5da6f6fd9ec",
-    "summary": "micro1 is engaging Grocery Store Associates to contribute to a customer's project focused on advancing AI technologies. In this role, you'll use your retail experience to help train next-generation AI systems. Your work will help AI models better understand and handle…",
+    "summary": "Communication, Customer Service, Product Recommendations, Grocery Products & Categories, - Retail Operations",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -19844,7 +19891,7 @@
       "tech"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 75,
     "payMax": 130,
@@ -19853,7 +19900,8 @@
     "externalId": "45a57090-53c6-4c9b-9eeb-3d148d9f6209",
     "summary": "micro1 is engaging Ground Combat & Special Operations SMEs to contribute to a customer's project focused on advanced military-activity evaluation. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-growth-marketing-manager-05481aa1-12c9-4a09-bece-014db686b5e5",
@@ -19909,7 +19957,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/9b4ec396-e531-477e-b879-67ed14ecff4f",
     "externalId": "9b4ec396-e531-477e-b879-67ed14ecff4f",
-    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
+    "summary": "RTL, Hardware",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -20056,7 +20104,7 @@
     "posted": "2026-11-10",
     "url": "https://jobs.micro1.ai/post/4bf88f49-2a1f-453f-91e5-c38dddf4afaf",
     "externalId": "4bf88f49-2a1f-453f-91e5-c38dddf4afaf",
-    "summary": "micro1 is looking for experienced Hematologists to support a customer project focused on improving AI-generated clinical documentation.",
+    "summary": "hematology expertise, clinical documentation review, ehr (electronic health record) documentation, written communication, attention to detail",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -20075,7 +20123,7 @@
     "posted": "2026-11-13",
     "url": "https://jobs.micro1.ai/post/b72e8b41-eadc-4b75-ba24-60fb852792c1",
     "externalId": "b72e8b41-eadc-4b75-ba24-60fb852792c1",
-    "summary": "micro1 is engaging Hematology Physicians to participate in a high-impact customer project focused on advancing clinical AI solutions. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "EHR, Hematology, Chemotherapy Cycles, History of Present Illness, Outpatient",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -20177,6 +20225,25 @@
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-10-28",
     "closedAt": "2026-11-13"
+  },
+  {
+    "id": "micro1-hospitalist-physician-locum-tenens-214bb4e7-e5e4-40a6-b1fa-857c",
+    "platform": "micro1",
+    "title": "Hospitalist Physician | Locum Tenens",
+    "categories": [
+      "medicine"
+    ],
+    "english": "unknown",
+    "status": "open",
+    "source": "micro1-portal",
+    "payMin": 100,
+    "payMax": 120,
+    "posted": "2026-12-08",
+    "url": "https://jobs.micro1.ai/post/214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc",
+    "externalId": "214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc",
+    "summary": "micro1 is engaging experienced Hospitalist Physicians to contribute their clinical expertise to an AI training project for a healthcare technology customer.",
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
   },
   {
     "id": "micro1-hospitalist-reviewer-6ec61d0d-4e7b-4e79-bcb6-23fab6b05923",
@@ -20283,7 +20350,7 @@
       "general"
     ],
     "english": "written",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 80,
     "payMax": 170,
@@ -20292,7 +20359,8 @@
     "externalId": "36174963-012b-4a8d-b955-12d48aac7b6f",
     "summary": "micro1 is engaging Human Intelligence Collectors to contribute their expertise in elicitation and investigative questioning on a specialized customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models…",
     "firstSeen": "2026-10-25",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-humanitarian-aid-representative-6ea926f9-3711-40d7-ba08-6b53367",
@@ -20309,7 +20377,7 @@
     "posted": "2026-10-23",
     "url": "https://jobs.micro1.ai/post/6ea926f9-3711-40d7-ba08-6b53367ebbb5",
     "externalId": "6ea926f9-3711-40d7-ba08-6b53367ebbb5",
-    "summary": "micro1 is engaging Humanitarian Aid Representatives to contribute their field expertise in humanitarian and civilian protection for a unique project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
+    "summary": "Civilian-protection judgment, IHL grounding, Proportionality reasoning",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -20340,7 +20408,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 21,
     "payMax": 45,
@@ -20349,7 +20417,8 @@
     "externalId": "d5a85608-940b-47b8-9b48-0c81944867cf",
     "summary": "Image Annotation, Image Evaluation, Visual Content, Constructive Feedback",
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-image-evaluation-us-only-0e33ea1f-c688-4d5e-a6c0-609aa8a2db27",
@@ -20359,7 +20428,7 @@
       "general"
     ],
     "english": "written",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 21,
     "payMax": 45,
@@ -20373,7 +20442,8 @@
       ]
     },
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-image-evaluation-expert-visual-arts-photography-2208e450-8d5c-4",
@@ -20549,7 +20619,7 @@
     "posted": "2026-12-06",
     "url": "https://jobs.micro1.ai/post/9ffd6617-ba8a-4bda-afed-d8e0eec203da",
     "externalId": "9ffd6617-ba8a-4bda-afed-d8e0eec203da",
-    "summary": "micro1 is engaging Independent Consultant, Sales, Marketing & Business Strategy (Domain Expert)s to contribute domain expertise to a customer's project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
+    "summary": "sales strategy, marketing strategy, business strategy, crm systems, saas tools, market analysis, client communication, workflow optimization, automation, consulting, critical thinking, commercial acumen, written communication, verbal communication, data-driven decision making",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -20648,7 +20718,7 @@
     "posted": "2026-11-30",
     "url": "https://jobs.micro1.ai/post/afe60e64-3620-4014-92ca-e9a171639089",
     "externalId": "afe60e64-3620-4014-92ca-e9a171639089",
-    "summary": "micro1 is engaging Infectious Disease Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback,…",
+    "summary": "infectious disease clinical expertise, clinical guideline knowledge, medical data review, clinical documentation, remote collaboration, diagnostic reasoning, evidence-based medicine, antimicrobial stewardship, clear written and verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -20687,7 +20757,7 @@
     "posted": "2026-10-20",
     "url": "https://jobs.micro1.ai/post/6fe1b365-e42d-4a8f-a474-89801118311e",
     "externalId": "6fe1b365-e42d-4a8f-a474-89801118311e",
-    "summary": "micro1 is engaging experienced Inpatient Care Physicians (MD/DO) to contribute specialized medical expertise to a forward-thinking AI project aimed at enhancing clinical documentation and decision support tools. In this role, you'll apply your expertise to help train…",
+    "summary": "Patient Assessment & Diagnosis, Inpatient Clinical Care, Clinical Decision-Making, Hospital Medicine",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -20725,7 +20795,7 @@
     "posted": "2026-10-20",
     "url": "https://jobs.micro1.ai/post/a0417769-16cd-43a1-a5c7-1226f2b10932",
     "externalId": "a0417769-16cd-43a1-a5c7-1226f2b10932",
-    "summary": "micro1 is engaging Inpatient Coders to contribute to a valued project focused on enhancing clinical coding accuracy and data quality. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "ICD-10, CCS, Inpatient Records, CPT",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -20744,7 +20814,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/aa257e80-a3d6-48a6-9f66-c4cd3c76443d",
     "externalId": "aa257e80-a3d6-48a6-9f66-c4cd3c76443d",
-    "summary": "icd-10-cm coding, icd-10-pcs coding, ms-drg assignment, apr-drg assignment, pre-bill review, drg validation, second-level coding audit, epic ehr, 3m encoder, solventum encoder, optum encoder, clinical documentation improvement, written communication, verbal communication, analyti",
+    "summary": "micro1 is engaging experienced Inpatient facility coders to contribute to a customer project focused on high-quality case review and adjudication. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -20782,7 +20852,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
     "externalId": "ff24bfd0-7ba8-431a-851a-3b7ae37c54dc",
-    "summary": "icd-10-cm coding, icd-10-pcs coding, drg assignment, ehr systems, medical documentation review, ahima or aapc certification (ccs or cic), quality assurance in medical coding, medical record auditing, written and verbal communication, attention to detail",
+    "summary": "micro1 is engaging Inpatient Medical Coders to contribute their expertise to a significant customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -20937,7 +21007,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/fe4f3882-875c-4168-92d0-0d53634676c3",
     "externalId": "fe4f3882-875c-4168-92d0-0d53634676c3",
-    "summary": "micro1 is engaging Internal Medicine Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical judgment to help train next-generation AI systems. You'll review AI responses to real-world medical requests from clinicians…",
+    "summary": "Internal Medicine, Clinical Diagnosis, Differential Diagnosis, Chronic Disease Management, Lab & Imaging Interpretation, Written communication, Verbal communication",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -21093,7 +21163,7 @@
     "posted": "2026-10-18",
     "url": "https://jobs.micro1.ai/post/f3648a6f-d267-445f-b861-b1be29ae322f",
     "externalId": "f3648a6f-d267-445f-b861-b1be29ae322f",
-    "summary": "micro1 is engaging Investment Banking Associates to participate in a customer’s strategic project focused on financial analysis, deal structuring, and capital markets insights. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
+    "summary": "financial modeling, valuation methodologies (dcf, comparable company analysis, precedent transactions), capital markets expertise, investment banking documentation (pitch books, information memoranda), written and verbal communication, remote collaboration, analytical thinking, t",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -21171,7 +21241,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/cdedef83-de80-4201-a659-7a88496f1212",
     "externalId": "cdedef83-de80-4201-a659-7a88496f1212",
-    "summary": "We are seeking seasoned Investment Funds Attorneys for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
+    "summary": "Fund Management, Fund Formation, Contract Redlining, Contract Negotiations",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -21372,7 +21442,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/0e78e401-56d5-423c-8b26-bcf85bab25ff",
     "externalId": "0e78e401-56d5-423c-8b26-bcf85bab25ff",
-    "summary": "micro1 is engaging Junior Lawyers to contribute to a customer’s project focused on enhancing legal AI systems. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
+    "summary": "legal document review, bluebook citation, legal writing and editing, legal analysis, cite-checking, attention to detail, remote collaboration, clear written and verbal communication, quality assurance, summarizing complex legal concepts",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -21391,7 +21461,7 @@
     "posted": "2026-11-12",
     "url": "https://jobs.micro1.ai/post/7fc07dfa-1d0e-4795-b8b2-805d3d41a48a",
     "externalId": "7fc07dfa-1d0e-4795-b8b2-805d3d41a48a",
-    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
+    "summary": "Machine Learning",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -21429,7 +21499,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/f350c584-3826-4835-986f-9bca48ed208a",
     "externalId": "f350c584-3826-4835-986f-9bca48ed208a",
-    "summary": "Job Summary: We are seeking Junior Transactional Attorneys for a part-time role at the forefront of legal AI. This opportunity is for early-career lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who…",
+    "summary": "Contract Redlining, Contract Negotiation, Contract Drafting, MSAs, NDAs, LPAs, ISDAs",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -21545,7 +21615,7 @@
     "categories": [
       "tech"
     ],
-    "english": "unknown",
+    "english": "fluent",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 60,
@@ -21553,7 +21623,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/bd135bc3-c23e-4498-93f7-ea6d620a6fd8",
     "externalId": "bd135bc3-c23e-4498-93f7-ea6d620a6fd8",
-    "summary": "Large Codebase, Frameworks, Codebases, Python, Open Source maintainer, systems engineer, LLMs, compiler engineer, infrastructure engineer, developer tools engineer, open source, CI/CD, debugging, performance profiling",
+    "summary": "You'll need: Recent hands-on experience shipping substantial changes in large codebases or frameworks, and public work we can look at (GitHub, merged pull requests, or similar).",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -21592,7 +21662,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/dc2ca458-5a54-4d0a-971b-3e9aff15a123",
     "externalId": "dc2ca458-5a54-4d0a-971b-3e9aff15a123",
-    "summary": "micro1 is engaging Law Students to contribute their legal expertise to a high-impact project for a customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
+    "summary": "legal research, legal writing, bluebook citation formatting, cite-checking, editorial review, us legal system knowledge, analytical reasoning, written communication, verbal communication, attention to detail",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -21611,7 +21681,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/1031bd16-b859-454b-a97c-a3b8ce1c606c",
     "externalId": "1031bd16-b859-454b-a97c-a3b8ce1c606c",
-    "summary": "micro1 is engaging Lawyers to contribute specialized legal expertise to a high-impact customer project within a collaborative platform environment. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
+    "summary": "legal research and analysis, bluebook citation formatting, legal writing and editing, cite-checking, us legal system knowledge, written and verbal communication, attention to detail, remote collaboration, feedback and critique, interpretation and synthesis of complex legal issues",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -21679,7 +21749,7 @@
     "categories": [
       "law"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 75,
@@ -21687,7 +21757,7 @@
     "posted": "2026-11-27",
     "url": "https://jobs.micro1.ai/post/5d3f6960-f04d-4907-a12e-c34782778925",
     "externalId": "5d3f6960-f04d-4907-a12e-c34782778925",
-    "summary": "We are seeking seasoned in-house lawyers for a part-time role at the forefront of legal AI. This opportunity is for experienced lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
+    "summary": "Contract Drafting, Contract Redlining, Contract Negotiation, NDA's, MSA's, DPA's",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -21698,7 +21768,7 @@
     "categories": [
       "law"
     ],
-    "english": "unknown",
+    "english": "fluent",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -21706,7 +21776,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/ef8f456c-dbba-4194-8568-20f4347ad7c3",
     "externalId": "ef8f456c-dbba-4194-8568-20f4347ad7c3",
-    "summary": "Contract Drafting, Contract Redlining, Contract Negotiation, NDA's, MSA's, DPA's",
+    "summary": "We are seeking seasoned in-house lawyers for a part-time role at the forefront of legal AI. This opportunity is for experienced lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -21744,7 +21814,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/210d9d7c-bf43-466a-a401-56a4675bb2b2",
     "externalId": "210d9d7c-bf43-466a-a401-56a4675bb2b2",
-    "summary": "Lean 4, Mathematics, Theorem Proving",
+    "summary": "micro1 is looking for developers with practical Lean 4 experience to contribute to a project focused on improving advanced AI systems.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -21822,7 +21892,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/7d28a472-ad90-4ab3-aa2d-d881a35ffcbe",
     "externalId": "7d28a472-ad90-4ab3-aa2d-d881a35ffcbe",
-    "summary": "We are seeking seasoned in-house Legal Counsels for a part-time role at the forefront of legal AI. This opportunity is for experienced lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep…",
+    "summary": "Contract Drafting, Contract Redlining, Contract Negotiation, NDA's, MSA's, DPA's",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -22155,7 +22225,7 @@
     "posted": "2026-11-15",
     "url": "https://jobs.micro1.ai/post/2777ffe8-a4d3-42bd-9e88-567557742387",
     "externalId": "2777ffe8-a4d3-42bd-9e88-567557742387",
-    "summary": "micro1 is engaging Legal Research Attorneys to contribute expertise to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world…",
+    "summary": "legal research, legal writing, analytical reasoning, westlaw, lexisnexis, bluebook citation, attention to detail, legal analysis, verbal communication, review and assessment, ai training (legal context)",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -22245,7 +22315,7 @@
     "categories": [
       "science"
     ],
-    "english": "unknown",
+    "english": "written",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 30,
@@ -22253,7 +22323,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/6edb7bba-063e-423e-bc2d-40758b70092f",
     "externalId": "6edb7bba-063e-423e-bc2d-40758b70092f",
-    "summary": "Methodological rigor, Source synthesis, Rubric fidelity, Data interpretation, Protocol fidelity",
+    "summary": "micro1 is engaging Life Sciences Research Assistants to contribute to a customer's project focused on creating next-generation AI benchmarks. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -22292,7 +22362,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/d159c27a-f44c-47eb-b915-86d23e3dd028",
     "externalId": "d159c27a-f44c-47eb-b915-86d23e3dd028",
-    "summary": "Python, Biology, Medicine, Materials, Neuroscience, Astronomy",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -22356,7 +22426,7 @@
     "posted": "2026-10-08",
     "url": "https://jobs.micro1.ai/post/0c6952e3-b783-407c-a451-b92996992038",
     "externalId": "0c6952e3-b783-407c-a451-b92996992038",
-    "summary": "Litigation Strategy, Legal Research, Legal, Case Management, Case Analysis",
+    "summary": "micro1 is engaging Litigation Attorneys to contribute expertise to a customer's project focused on managing and resolving complex legal disputes. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason,…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -22478,7 +22548,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/264af779-6d86-4f48-9674-676a922a309b",
     "externalId": "264af779-6d86-4f48-9674-676a922a309b",
-    "summary": "We are seeking seasoned M&A attorneys for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have deep experience with…",
+    "summary": "Contract Negotiations, Contract Drafting, Contract Redlining, Mergers and Acquisitions",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -22536,7 +22606,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/8dd58c0e-78c8-44b4-a8e3-0bfbfc1f765f",
     "externalId": "8dd58c0e-78c8-44b4-a8e3-0bfbfc1f765f",
-    "summary": "Machine Learning",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -22704,7 +22774,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -22713,7 +22783,8 @@
     "externalId": "caf5f26f-2832-466f-8667-8c6dbbc59e30",
     "summary": "Outboard engine diagnostics (fuel - ignition - EFI - cooling), Rigging - repower - service procedures, Service documentation and warranty",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-marketing-analytics-lead-37a2aba9-4afe-443e-84a4-4660e2a6f89f",
@@ -22808,7 +22879,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/823d82cc-fdf0-4c6d-9c21-d14241c38f2e",
     "externalId": "823d82cc-fdf0-4c6d-9c21-d14241c38f2e",
-    "summary": "Python, Materials Science",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -22847,7 +22918,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/7bb29087-0c94-4f52-a89f-a8932e4894eb",
     "externalId": "7bb29087-0c94-4f52-a89f-a8932e4894eb",
-    "summary": "Lean 4, Mathematics, Theorem Proving",
+    "summary": "micro1 is looking for Math Programmers with practical Lean 4 experience to contribute to a project focused on improving advanced AI systems.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -22866,7 +22937,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/9701abf9-febd-4f13-9183-80257478f22a",
     "externalId": "9701abf9-febd-4f13-9183-80257478f22a",
-    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active.",
+    "summary": "Mathematics, Python, Programming Languages, Research, Applied Math",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -22906,7 +22977,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/16a30c0f-7cb0-4587-82e1-0de5c2762cd7",
     "externalId": "16a30c0f-7cb0-4587-82e1-0de5c2762cd7",
-    "summary": "Lean 4, Mathematics, Theorem Proving",
+    "summary": "micro1 is looking for contributors with publicly verifiable mathlib experience to support a project focused on improving advanced AI systems.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -23043,7 +23114,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/1826f264-38a0-48c0-9c12-ad50a7433051",
     "externalId": "1826f264-38a0-48c0-9c12-ad50a7433051",
-    "summary": "3D CAD modeling, interpreting technical drawings, Conceptual understanding of stress analysis/FEA, Technical documentation (specs, tolerances), SolidWorks, NX, Creo, or CATIA",
+    "summary": "micro1 is selecting experienced Mechanical Engineer - AI trainers to contribute to a customer project focused on developing advanced AI systems for engineering applications. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -23062,7 +23133,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/bb9f4d6d-ac5b-4cc6-b17d-db1a60d3b754",
     "externalId": "bb9f4d6d-ac5b-4cc6-b17d-db1a60d3b754",
-    "summary": "Python, Mechanical Engineering",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -23143,7 +23214,7 @@
     "posted": "2026-10-07",
     "url": "https://jobs.micro1.ai/post/865bada5-304f-4f28-aa8d-5b0331975b16",
     "externalId": "865bada5-304f-4f28-aa8d-5b0331975b16",
-    "summary": "CPT, ICD-10, AAPC Certification, Outpatient Coding, HCPCS",
+    "summary": "micro1 is engaging Medical Coders to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your outpatient coding expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -23162,7 +23233,7 @@
     "posted": "2026-10-08",
     "url": "https://jobs.micro1.ai/post/9461932b-7cfe-41c8-b7db-4d0b0d599187",
     "externalId": "9461932b-7cfe-41c8-b7db-4d0b0d599187",
-    "summary": "icd-10-cm coding, icd-10-pcs coding, ms-drg assignment, clinical documentation review, ccs or cic certification, coding guideline interpretation, medical record annotation, written and verbal communication, attention to detail, data quality assurance",
+    "summary": "micro1 is engaging Medical Coders (CCS / CIC certified) to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -23200,7 +23271,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/caa30643-580d-4e59-8c7d-32c4b6515dc1",
     "externalId": "caa30643-580d-4e59-8c7d-32c4b6515dc1",
-    "summary": "micro1 is engaging Medical Communications Managers to participate in a customer’s project focused on developing advanced AI-assisted tools for medical communications and healthcare provider (HCP) engagement. In this role, you'll apply your expertise to help train…",
+    "summary": "communication, medical Writing, regulatory",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23219,7 +23290,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/c05fd04c-2a07-44b0-973c-9271f7f4d5d2",
     "externalId": "c05fd04c-2a07-44b0-973c-9271f7f4d5d2",
-    "summary": "micro1 is seeking Medical Doctors from a variety of clinical backgrounds to contribute their expertise to a client's AI training project. In this role, you will apply your medical knowledge, clinical experience, and professional judgment to help improve how AI systems…",
+    "summary": "medical knowledge, clinical reasoning, analytical skills, attention to detail, evidence-based medicine, critical assessment, clear communication, medical information evaluation, ai training support, feedback provision",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -23230,7 +23301,7 @@
     "categories": [
       "medicine"
     ],
-    "english": "unknown",
+    "english": "written",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 140,
@@ -23238,7 +23309,7 @@
     "posted": "2026-11-20",
     "url": "https://jobs.micro1.ai/post/a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba",
     "externalId": "a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba",
-    "summary": "clinical expertise, medical content review, english communication, attention to detail, ai model evaluation",
+    "summary": "micro1 is looking for licensed physicians based in Mexico to participate in an exciting project supporting the development and improvement of AI models.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -23336,7 +23407,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/a6136099-73ae-4715-9b4b-2dfb90fac2ca",
     "externalId": "a6136099-73ae-4715-9b4b-2dfb90fac2ca",
-    "summary": "micro1 is engaging Medical Writers / Clinical Document Authors to participate in a customer’s project focused on developing advanced AI-assisted writing tools for clinical documentation. In this role, you'll apply your expertise to help train next-generation AI systems. Your…",
+    "summary": "regulatory medical writing, clinical study report authoring, ich e3 guidelines, scientific accuracy assessment, source data verification, clinical protocol interpretation, tfl (tables, figures, listings) analysis, written communication, structured feedback provision, collaborativ",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23380,7 +23451,7 @@
     "posted": "2026-10-12",
     "url": "https://jobs.micro1.ai/post/a6091fe2-e1e0-4460-b9db-6a513ceead46",
     "externalId": "a6091fe2-e1e0-4460-b9db-6a513ceead46",
-    "summary": "Medicare, Enrollment, Coordination, Coverage, COBRA",
+    "summary": "micro1 is looking for Medicare Enrollment Specialists to help evaluate and improve AI systems on Medicare topics. You’ll use your Social Security or employer benefits experience to check that questions sound like real beneficiaries and that answers are correct and useful.…",
     "countries": {
       "allow": [
         "US"
@@ -23396,7 +23467,7 @@
     "categories": [
       "general"
     ],
-    "english": "unknown",
+    "english": "written",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23404,7 +23475,27 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/3db9fb39-3cb9-4111-bfee-d097e7c8c62d",
     "externalId": "3db9fb39-3cb9-4111-bfee-d097e7c8c62d",
-    "summary": "military operations expertise, operational planning, military doctrine development, training evaluation, analytical reasoning, written communication, scenario development, assessment rubric creation, after-action review, factual accuracy assessment",
+    "summary": "micro1 is looking for experienced current and former intelligence, military and national security professionals with backgrounds in intelligence analysis, collection, surveillance or related national security specializations to contribute to a client project focused on AI…",
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
+  },
+  {
+    "id": "micro1-military-intelligence-surveillance-expert-romanian-speaking-d2d",
+    "platform": "micro1",
+    "title": "Military Intelligence & Surveillance Expert - Romanian Speaking",
+    "categories": [
+      "language"
+    ],
+    "english": "written",
+    "status": "open",
+    "source": "micro1-portal",
+    "payMin": 90,
+    "payMax": 170,
+    "language": "ro",
+    "posted": "2026-12-08",
+    "url": "https://jobs.micro1.ai/post/d2db82d2-e25e-44d4-bccd-27d674932903",
+    "externalId": "d2db82d2-e25e-44d4-bccd-27d674932903",
+    "summary": "micro1 is looking for experienced current and former intelligence, military and national security professionals with backgrounds in intelligence analysis, collection, surveillance or related national security specializations to contribute to a client project focused on AI…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23415,7 +23506,7 @@
     "categories": [
       "language"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23424,7 +23515,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/a07fa43e-15ea-4e34-b06c-18c3a6ce4943",
     "externalId": "a07fa43e-15ea-4e34-b06c-18c3a6ce4943",
-    "summary": "micro1 is looking for experienced current and former intelligence, military and national security professionals with backgrounds in intelligence analysis, collection, surveillance or related national security specializations to contribute to a client project focused on AI…",
+    "summary": "intelligence analysis, surveillance, analytical reasoning, english (excellent written communication), intelligence reporting standards, source evaluation, development of evaluation rubrics, identifying inaccuracies and gaps in reasoning, counterintelligence, all-source intelligen",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23454,7 +23545,7 @@
     "categories": [
       "language"
     ],
-    "english": "written",
+    "english": "fluent",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23463,7 +23554,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/16814b19-23b2-432c-98a4-c91126261d2c",
     "externalId": "16814b19-23b2-432c-98a4-c91126261d2c",
-    "summary": "micro1 is looking for experienced current and former intelligence, military and national security professionals with backgrounds in intelligence analysis, collection, surveillance or related national security specializations to contribute to a client project focused on AI…",
+    "summary": "intelligence analysis, surveillance, analytical reasoning, french (professional fluency), english (excellent written communication), intelligence reporting standards, source evaluation, development of evaluation rubrics, ai model evaluation, identifying inaccuracies and gaps in r",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23494,7 +23585,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 80,
     "payMax": 170,
@@ -23503,7 +23594,8 @@
     "externalId": "4d2cbc05-6fe2-4f0e-93e5-5adb50d51841",
     "summary": "intelligence analysis, surveillance, analytical reasoning, intelligence reporting, written communication",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-military-intelligence-expert-japanese-speaking-0a0e2b93-e99f-48",
@@ -23512,7 +23604,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23521,7 +23613,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/0a0e2b93-e99f-488c-b595-8754bf493d98",
     "externalId": "0a0e2b93-e99f-488c-b595-8754bf493d98",
-    "summary": "micro1 is engaging Military Intelligence Experts - Japanese Speaking to contribute to a customer's project focused on advancing defense and security AI capabilities. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
+    "summary": "military intelligence analysis, japanese-english bilingual proficiency, surveillance expertise, intelligence reporting, analytical quality assurance",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23532,7 +23624,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23541,7 +23633,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/e2789da1-250f-490a-af43-ab7c22b1e2e3",
     "externalId": "e2789da1-250f-490a-af43-ab7c22b1e2e3",
-    "summary": "micro1 is engaging Military Intelligence Expert - Polish Speakings to contribute to a customer's intelligence-focused project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "intelligence analysis, surveillance expertise, polish language proficiency, english language proficiency, intelligence reporting, analytical rigor, developing evaluation rubrics, factual accuracy assessment, intelligence terminology, structured feedback writing, humint, sigint, g",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23561,7 +23653,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/476ebcdd-e17c-46d7-bb3d-b0ae7ada43bf",
     "externalId": "476ebcdd-e17c-46d7-bb3d-b0ae7ada43bf",
-    "summary": "micro1 is engaging Military Intelligence Experts - Portuguese Speaking to contribute to strategic initiatives within a customer’s project. In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
+    "summary": "military intelligence analysis, surveillance expertise, portuguese (professional proficiency), english (professional proficiency), intelligence report evaluation, structured feedback, analytical skills, intelligence assessment methodologies, intelligence terminology, fact-checkin",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23572,7 +23664,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23581,7 +23673,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/22e84210-4cd9-483c-b4f2-03b9df26ad07",
     "externalId": "22e84210-4cd9-483c-b4f2-03b9df26ad07",
-    "summary": "micro1 is engaging Military Intelligence Experts - Spanish Speaking to contribute specialized insight to a dynamic customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
+    "summary": "military intelligence analysis, surveillance expertise, intelligence reporting, spanish-english professional proficiency, analytical skills, structured feedback, intelligence assessment methodologies, factual accuracy review, development of evaluation rubrics, humint, sigint, geo",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23620,7 +23712,7 @@
     "posted": "2026-10-23",
     "url": "https://jobs.micro1.ai/post/21bb587d-cd06-407b-95eb-44a44a5dc803",
     "externalId": "21bb587d-cd06-407b-95eb-44a44a5dc803",
-    "summary": "micro1 is engaging Military Legal Advisors to contribute to a customer's project focused on evaluating and defining lawful/unlawful boundary cases within the defense and international law domains. In this role, you'll apply your expertise to help train next-generation AI…",
+    "summary": "LOAC, International-law application, Lawful-boundary discrimination, Legal-uncertainty reasoning",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -23716,7 +23808,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/e058ab4f-219c-4f5e-8d32-fd439f7e34c4",
     "externalId": "e058ab4f-219c-4f5e-8d32-fd439f7e34c4",
-    "summary": "Military Operations Expertise, Operational Planning, Military Doctrine Development, Training Evaluation, Analytical Reasoning, Written Communication (English), Scenario Development, Evaluation Rubric Development, After-Action Review, Attention to Detail",
+    "summary": "micro1 is engaging Military Operations Advisors - South Korea to contribute their expertise to a leading-edge customer project focused on military training and evaluation. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23766,7 +23858,7 @@
     "categories": [
       "business"
     ],
-    "english": "unknown",
+    "english": "written",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23774,7 +23866,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/b5fa1327-d0c4-4dac-b6e6-39dbe74e7365",
     "externalId": "b5fa1327-d0c4-4dac-b6e6-39dbe74e7365",
-    "summary": "military operations expertise, operational planning, military doctrine development, training evaluation, analytical reasoning, written communication, scenario development, assessment rubric creation, after-action review, factual accuracy assessment",
+    "summary": "micro1 is looking for experienced current and former military professionals with backgrounds in the U.S. Armed Forces, allied armed forces, NATO or relevant defense organizations to contribute to a client project focused on AI training and evaluation.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23785,7 +23877,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23794,7 +23886,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/03bfa83a-7b0d-45cc-b749-07507c34d2fe",
     "externalId": "03bfa83a-7b0d-45cc-b749-07507c34d2fe",
-    "summary": "micro1 is engaging Military Operations Experts - Japanese Speaking to contribute to a customer's project focused on improving advanced systems with real-world military expertise. In this role, you'll apply your expertise to help train next-generation AI systems. Your work…",
+    "summary": "military operations expertise, japanese language fluency, english language proficiency, military doctrine analysis, operational planning, scenario design, written communication, verbal communication, cross-cultural communication, command and leadership experience, logistical coor",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23805,7 +23897,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23814,7 +23906,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/33615ecc-c41a-4c62-8ae3-4ff28c7fdb4b",
     "externalId": "33615ecc-c41a-4c62-8ae3-4ff28c7fdb4b",
-    "summary": "micro1 is engaging Military Operations Experts - Polish Speaking to contribute their extensive knowledge to a customer project focused on enhancing the capabilities of advanced AI systems. In this role, you'll apply your expertise to help train next-generation AI systems.…",
+    "summary": "military operations expertise, operational planning, military doctrine analysis, tactical strategy development, bilingual communication (polish and english), written communication, scenario development, analytical thinking, attention to detail, content review and critique, collab",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23825,7 +23917,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23834,7 +23926,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/07da9008-03f8-4f36-a0ee-f9f8b43db47b",
     "externalId": "07da9008-03f8-4f36-a0ee-f9f8b43db47b",
-    "summary": "micro1 is engaging Military Operations Experts - Portuguese Speaking to contribute specialized insights to a transformative customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
+    "summary": "military operational planning, portuguese language fluency, military doctrine analysis, technical writing (portuguese and english), joint and multinational military operations, command and control systems knowledge, scenario-based content creation, after-action report development",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23845,7 +23937,7 @@
     "categories": [
       "language"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 80,
@@ -23854,7 +23946,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/4b9c6a71-7948-49b8-8211-e4251acdc27b",
     "externalId": "4b9c6a71-7948-49b8-8211-e4251acdc27b",
-    "summary": "micro1 is engaging Military Operations Experts - Spanish Speaking to collaborate on a customer's project focused on military strategy and operational intelligence. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
+    "summary": "military operations expertise, military doctrine analysis, operational planning, command decision-making, joint and coalition operations, bilingual communication (spanish and english), military terminology translation, written communication, verbal communication, analytical skill",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23884,7 +23976,7 @@
     "categories": [
       "language"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23893,7 +23985,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/e8c61fab-69ee-4c3f-af90-463af6812e17",
     "externalId": "e8c61fab-69ee-4c3f-af90-463af6812e17",
-    "summary": "micro1 is looking for experienced current and former military professionals with backgrounds in the French Armed Forces, NATO, allied armed forces or relevant defense organizations to contribute to a client project focused on AI training and evaluation.",
+    "summary": "military operations expertise, operational planning, military doctrine analysis, joint operations experience, evaluation rubric development, french language fluency, analytical skills, written communication (english), military command experience, training evaluation, after-action",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23913,7 +24005,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/ffe14cc6-bdfe-43bd-882b-ee6f0941b0c4",
     "externalId": "ffe14cc6-bdfe-43bd-882b-ee6f0941b0c4",
-    "summary": "micro1 is looking for experienced current and former military professionals with backgrounds in the Armed Forces, NATO, allied armed forces or relevant defense organizations to contribute to a client project focused on AI training and evaluation.",
+    "summary": "military operations expertise, operational planning, military doctrine analysis, joint operations experience, evaluation rubric development, french language fluency, analytical skills, written communication (english), military command experience, training evaluation, after-action",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23924,7 +24016,7 @@
     "categories": [
       "language"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 90,
@@ -23933,7 +24025,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/f42afd27-20eb-4660-92c1-1ceaa71b9eec",
     "externalId": "f42afd27-20eb-4660-92c1-1ceaa71b9eec",
-    "summary": "micro1 is looking for experienced current and former military professionals with backgrounds in the NATO, allied armed forces or relevant defense organizations to contribute to a client project focused on AI training and evaluation.",
+    "summary": "military operations expertise, operational planning, military doctrine analysis, joint operations experience, written communication (english), military command experience, russian language proficiency",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -23964,7 +24056,7 @@
       "business"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 80,
     "payMax": 170,
@@ -23973,7 +24065,8 @@
     "externalId": "bcac5ab4-8e27-4dc4-9970-8a25d2c10b47",
     "summary": "military operations expertise, operational planning, military doctrine analysis, training evaluation, analytical reasoning, written communication, after-action review, doctrine development, command structure understanding, english proficiency",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-military-training-and-readiness-advisor-cf209626-7a62-4d74-a629",
@@ -24068,7 +24161,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/cf351411-3ea6-400b-ae57-369d9b2884c5",
     "externalId": "cf351411-3ea6-400b-ae57-369d9b2884c5",
-    "summary": "Machine Learning",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -24101,7 +24194,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -24110,7 +24203,8 @@
     "externalId": "3002bfd3-f49f-427e-b10b-486c0672395c",
     "summary": "Automotive 12V electrical diagnostics from wiring diagrams, Mobility conversion systems (lifts - ramps - kneeling - hand controls), Service procedures and technician training",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-music-sound-annotation-expert-bff394b3-ebf8-462e-bfaa-9e9fbe4da",
@@ -24291,7 +24385,7 @@
     "posted": "2026-11-29",
     "url": "https://jobs.micro1.ai/post/fee3f048-a229-4386-bf43-1890d891cfcd",
     "externalId": "fee3f048-a229-4386-bf43-1890d891cfcd",
-    "summary": "micro1 is engaging Nephrologists to take part in a project for a healthcare technology customer. In this role, you'll use your expertise to help train next-generation AI systems. You'll review AI-generated data about nephrology and give expert feedback, making sure outputs…",
+    "summary": "Nephrology, Clinical data review, Evidence-based medicine, Written communication, Verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -24390,7 +24484,7 @@
     "posted": "2026-11-30",
     "url": "https://jobs.micro1.ai/post/a0e3dea5-4e95-4d05-8150-9f8a354c850b",
     "externalId": "a0e3dea5-4e95-4d05-8150-9f8a354c850b",
-    "summary": "micro1 is engaging Obstetrics and Gynecology (OB/GYN) Physicians to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide…",
+    "summary": "obstetrics and gynecology clinical expertise, clinical guideline knowledge, medical content review, evidence-based practice, diagnostic reasoning, clinical documentation, remote work proficiency, digital collaboration tools, medical data analysis, feedback and communication skill",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -24409,7 +24503,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/8de073ac-c639-481d-a5f1-e8d066a4e6e1",
     "externalId": "8de073ac-c639-481d-a5f1-e8d066a4e6e1",
-    "summary": "micro1 is engaging Oncologists to take part in a project for a healthcare technology customer. In this role, you'll use your clinical judgment to help train next-generation AI systems. You'll review AI responses to real-world oncology requests from clinicians and the public,…",
+    "summary": "Oncology, Cancer Treatment Planning, Clinical Decision-Making, Evidence-Based Medicine, Medical Writing, Written communication, Verbal communication",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -24524,7 +24618,7 @@
     "posted": "2026-11-29",
     "url": "https://jobs.micro1.ai/post/5810f305-bcc1-4b0a-bc20-875b32653220",
     "externalId": "5810f305-bcc1-4b0a-bc20-875b32653220",
-    "summary": "micro1 is engaging Ophthalmologists to take part in a project for a healthcare technology customer. In this role, you'll use your expertise to help train next-generation AI systems. You'll review AI-generated data about ophthalmology and give expert feedback, making sure…",
+    "summary": "Ophthalmology, Clinical data review, Evidence-based medicine, Written communication, Verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -24563,7 +24657,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/e7179846-9c79-4c72-bdbd-3c81d0a5e690",
     "externalId": "e7179846-9c79-4c72-bdbd-3c81d0a5e690",
-    "summary": "orthopedic surgery, clinical reasoning, musculoskeletal imaging interpretation, evidence-based medicine, surgical technique assessment, clinical guidelines adherence, postoperative management, rehabilitation protocols, diagnostic imaging interpretation, complication management, p",
+    "summary": "micro1 is engaging Orthopedic Surgeons to take part in a project for a healthcare technology customer. In this role, you'll use your clinical and surgical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -24580,7 +24674,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/5254a8a3-9535-40b2-9ba8-424ba5991d88",
     "externalId": "5254a8a3-9535-40b2-9ba8-424ba5991d88",
-    "summary": "otolaryngology clinical expertise, surgical technique assessment, clinical guideline interpretation, diagnostic reasoning, ai-generated content review, medical accuracy verification, identifying clinical risks, providing expert feedback, knowledge of current ent guidelines, exper",
+    "summary": "micro1 is engaging Otolaryngologists to take part in a project for a healthcare technology customer. In this role, you'll use your clinical and surgical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -24651,10 +24745,11 @@
     "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
+    "payUnit": "task",
     "posted": "2026-10-07",
     "url": "https://jobs.micro1.ai/post/15258a67-70c6-418b-aabc-af3bb643a336",
     "externalId": "15258a67-70c6-418b-aabc-af3bb643a336",
-    "summary": "digital photography, video recording, attention to detail, following instructions, independent work, image and video quality assessment, issue reporting",
+    "summary": "micro1 is recruiting participants for a paid photo data collection project supporting the development and evaluation of artificial intelligence (AI) systems.",
     "countries": {
       "allow": [
         "US"
@@ -24696,11 +24791,10 @@
     "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
-    "payUnit": "task",
     "posted": "2026-10-26",
     "url": "https://jobs.micro1.ai/post/57f7606f-5b4f-42a5-af38-e4b148f2c06a",
     "externalId": "57f7606f-5b4f-42a5-af38-e4b148f2c06a",
-    "summary": "micro1 is recruiting participants for a paid photo data collection project supporting the development and evaluation of artificial intelligence (AI) systems.",
+    "summary": "digital photography, video recording, attention to detail, following instructions, independent work, image and video quality assessment, issue reporting",
     "countries": {
       "allow": [
         "ZZ"
@@ -24720,10 +24814,11 @@
     "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
+    "payUnit": "task",
     "posted": "2026-10-07",
     "url": "https://jobs.micro1.ai/post/6fb2682b-0443-47ad-a9e4-dc56e26d053b",
     "externalId": "6fb2682b-0443-47ad-a9e4-dc56e26d053b",
-    "summary": "digital photography, video recording, attention to detail, following instructions, independent work, image and video quality assessment, issue reporting",
+    "summary": "micro1 is recruiting participants for a paid photo data collection project supporting the development and evaluation of artificial intelligence (AI) systems.",
     "countries": {
       "allow": [
         "US"
@@ -24875,7 +24970,7 @@
     "categories": [
       "law"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 50,
@@ -24883,7 +24978,7 @@
     "posted": "2026-12-07",
     "url": "https://jobs.micro1.ai/post/8e5678dc-0d7a-4115-a221-a0a73edec847",
     "externalId": "8e5678dc-0d7a-4115-a221-a0a73edec847",
-    "summary": "You'll need: Recent hands-on legal research and citation work, as a paralegal or as a current student at a top-ranked law school, and working knowledge of Bluebook. Advanced English.",
+    "summary": "legal research, legal writing, analytical reasoning, bluebook citation, attention to detail, legal analysis, verbal communication, review and assessment, ai training (legal context), bluebook",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -24942,7 +25037,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/1d9074a2-6be1-4692-9563-d93b9ff4b8c0",
     "externalId": "1d9074a2-6be1-4692-9563-d93b9ff4b8c0",
-    "summary": "micro1 is engaging Parking Compliance and Citation Review Specialists to contribute expertise to a customer project focused on parking and micromobility citation adjudication. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
+    "summary": "parking citation adjudication, curb marking and signage interpretation, meter and permit rules, micromobility compliance, vehicle scene photography",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -24961,6 +25056,7 @@
     "posted": "2026-10-12",
     "url": "https://jobs.micro1.ai/post/c3c2db93-38c2-4a62-8f9f-81b65cdb5c10",
     "externalId": "c3c2db93-38c2-4a62-8f9f-81b65cdb5c10",
+    "summary": "micro1 is looking for Passport Acceptance Agents to help evaluate and improve AI systems on passport topics. You’ll use your front-counter experience to check that questions sound like real applicants and that answers are correct and useful. Accuracy comes first. No AI…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -25000,6 +25096,25 @@
     "url": "https://jobs.micro1.ai/post/cf02a995-bac4-4503-b872-cb8cdbc536de",
     "externalId": "cf02a995-bac4-4503-b872-cb8cdbc536de",
     "firstSeen": "2026-11-13",
+    "lastSeen": "2026-12-08"
+  },
+  {
+    "id": "micro1-pathologist-7fe94441-482e-4f42-96f7-daf1b1957b54",
+    "platform": "micro1",
+    "title": "Pathologist",
+    "categories": [
+      "medicine"
+    ],
+    "english": "unknown",
+    "status": "open",
+    "source": "micro1-portal",
+    "payMin": 80,
+    "payMax": 100,
+    "posted": "2026-12-08",
+    "url": "https://jobs.micro1.ai/post/7fe94441-482e-4f42-96f7-daf1b1957b54",
+    "externalId": "7fe94441-482e-4f42-96f7-daf1b1957b54",
+    "summary": "Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters.",
+    "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
   {
@@ -25067,7 +25182,7 @@
     "categories": [
       "law"
     ],
-    "english": "written",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 100,
@@ -25075,7 +25190,7 @@
     "posted": "2026-10-14",
     "url": "https://jobs.micro1.ai/post/47ae77fa-cc3b-40f5-bdc6-eca4d11cc73e",
     "externalId": "47ae77fa-cc3b-40f5-bdc6-eca4d11cc73e",
-    "summary": "micro1 is seeking experienced Personal Injury Lawyers to contribute to a project focused on improving AI systems' legal reasoning and accuracy. You will review legal scenarios, evaluate AI-generated legal work, and provide expert feedback to help train advanced AI models.",
+    "summary": "legal reasoning, issue-spotting, document review, personal injury law, civil litigation, written communication, attention to detail, ai-generated content evaluation, legal research, providing structured feedback",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -25094,7 +25209,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/e33fe0f2-be2c-4bd7-ae0e-e7ea089aa2cc",
     "externalId": "e33fe0f2-be2c-4bd7-ae0e-e7ea089aa2cc",
-    "summary": "micro1 is engaging Pharmacovigilance Experts to contribute their advanced drug safety expertise on a key customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
+    "summary": "pharmacovigilance, drug safety report authoring, dsur/psur/pbrer review, ich e2f and ich e2c(r2) compliance, gvp guidelines, aggregate safety data analysis, signal management, benefit-risk assessment, meddra coding, seriousness and causality assessment, expectedness determination",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -25229,7 +25344,7 @@
     "posted": "2026-11-29",
     "url": "https://jobs.micro1.ai/post/704e63bd-803a-4de2-89ae-2c0d53becb19",
     "externalId": "704e63bd-803a-4de2-89ae-2c0d53becb19",
-    "summary": "micro1 partners with leading healthcare companies that need real clinical judgment to build and evaluate their models. New projects often start on short notice, so we keep this panel open year-round and invite members first when one launches. No AI experience is required;…",
+    "summary": "Clinical medicine, Clinical data review, Evidence-based medicine, Written communication, Verbal communication",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -25248,7 +25363,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/6051f146-9e74-44ba-bd0e-6558aab95afa",
     "externalId": "6051f146-9e74-44ba-bd0e-6558aab95afa",
-    "summary": "micro1 is engaging Physics Experts (Gravity and Holography) to participate in a frontier research-level physics benchmark project focused on gravity, cosmology, and holography. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will…",
+    "summary": "General Relativity, Cosmology, Holography, Quantum Field Theory, String Theory, LaTeX",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25288,7 +25403,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/94cc73a6-b8fe-496a-a8ad-4a3466db76f4",
     "externalId": "94cc73a6-b8fe-496a-a8ad-4a3466db76f4",
-    "summary": "micro1 is engaging Physics Experts (PhD / Postdoc) to contribute their advanced knowledge to a frontier research-level physics benchmark, supporting a customer’s innovative project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work…",
+    "summary": "Physics, Theoretical Physics, Mathematical Physics, Quantum Physics, LaTeX",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25307,7 +25422,7 @@
     "posted": "2026-11-14",
     "url": "https://jobs.micro1.ai/post/72c41508-c619-471f-acb1-3ea0c5231254",
     "externalId": "72c41508-c619-471f-acb1-3ea0c5231254",
-    "summary": "micro1 is engaging Physics Experts (Quantum Optics and Atomic Physics) to contribute to a customer's ambitious research-driven benchmarking project at the frontiers of quantum science. In this role, you'll apply your expertise to help train next-generation AI systems. Your…",
+    "summary": "Quantum Optics, Atomic Physics, Quantum Sensing, Optical Lattices, Laser Physics, LaTeX",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25386,7 +25501,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/539bd8bc-374f-4c75-bf03-0648c3b9c47d",
     "externalId": "539bd8bc-374f-4c75-bf03-0648c3b9c47d",
-    "summary": "Biotechnology, Biology, Machine Learning",
+    "summary": "Schedule: Flexible-you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25491,7 +25606,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/12a7895e-f1d8-4831-bf45-47a5d4fced8b",
     "externalId": "12a7895e-f1d8-4831-bf45-47a5d4fced8b",
-    "summary": "micro1 is engaging Portuguese Language Experts (Portugal) to contribute to a customer’s audio annotation project focused on European Portuguese. In this role, you’ll apply your expertise to help train next-generation AI systems. This engagement is ideal for those with…",
+    "summary": "Portuguese, Dialect, Linguistics, Transcription, Portuguese Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25742,7 +25857,7 @@
     "posted": "2026-11-17",
     "url": "https://jobs.micro1.ai/post/24119d95-0db7-463e-9137-ee958c847c6e",
     "externalId": "24119d95-0db7-463e-9137-ee958c847c6e",
-    "summary": "sony alpha 1 ii operation, digital photography, photo editing, attention to detail, following instructions",
+    "summary": "micro1 is looking for professional photographers who own or have reliable access to a Sony Alpha 1 II camera to participate in a photography project supporting AI development.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -25761,7 +25876,7 @@
     "posted": "2026-11-18",
     "url": "https://jobs.micro1.ai/post/708edbc2-6ef7-487d-a41b-0fb0603f06a8",
     "externalId": "708edbc2-6ef7-487d-a41b-0fb0603f06a8",
-    "summary": "Product Research, Price Comparison, Consumer Insights, Market Research, Product Evaluation",
+    "summary": "micro1 is engaging Professional Shoppers to contribute expert insights and analyses for a high-impact customer project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25804,7 +25919,7 @@
     "posted": "2026-11-12",
     "url": "https://jobs.micro1.ai/post/9dd55f6b-f862-41a1-8412-4c3012507646",
     "externalId": "9dd55f6b-f862-41a1-8412-4c3012507646",
-    "summary": "You'll need: An active personal ChatGPT account (Free or Plus), access to a computer or smartphone, and availability during the project window.",
+    "summary": "ChatGPT, AI agents, Attention to Detail, Following Instructions",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25842,7 +25957,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/d4fe336c-9063-4171-889a-726c00db127a",
     "externalId": "d4fe336c-9063-4171-889a-726c00db127a",
-    "summary": "surface preparation and profile inspection, dry film thickness and environmental measurements, holiday and adhesion testing, coating failure analysis, inspection reports",
+    "summary": "micro1 is engaging Protective Coatings Inspectors to contribute their domain expertise to a customer’s protective coatings project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -25880,7 +25995,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/ba5bbe54-fe56-43e7-adc6-915f2886c887",
     "externalId": "ba5bbe54-fe56-43e7-adc6-915f2886c887",
-    "summary": "clinical assessment, psychiatric diagnosis, evidence-based treatment planning, written and verbal communication, remote collaboration",
+    "summary": "micro1 is engaging Psychiatrists to contribute to a customer's project focused on enhancing mental health understanding and AI development. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25900,7 +26015,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/92b854f4-4b4f-4480-9a27-0070d1e87bc3",
     "externalId": "92b854f4-4b4f-4480-9a27-0070d1e87bc3",
-    "summary": "clinical psychology, mental health assessment, evidence-based practice, written and verbal communication, clinical documentation, review and annotation of psychological data, case study analysis, digital collaboration tools, ethical standards in mental health, attention to detail",
+    "summary": "micro1 is engaging Psychology PhDs to participate in a high-impact project supporting a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -25980,7 +26095,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/6d278a40-0028-4b33-b2f0-5db4348e9297",
     "externalId": "6d278a40-0028-4b33-b2f0-5db4348e9297",
-    "summary": "First Article Inspection (AS9102), Cosmetic Defect Acceptance, Web/Line Inspection Disposition, Hull & Marine Survey, Government Source Inspection (DCMA & FAR Part 46)",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -25999,7 +26114,7 @@
     "posted": "2026-10-09",
     "url": "https://jobs.micro1.ai/post/c8cdec0c-76b7-40ae-9764-fb170200408a",
     "externalId": "c8cdec0c-76b7-40ae-9764-fb170200408a",
-    "summary": "python, r, pandas, numpy, scipy, fixed income analysis, rates markets expertise, systematic strategy backtesting, yield curve modeling, carry/roll-down analytics, relative value trading, sofr/eurodollar instruments, treasury futures, statistical rigor, factor modeling, alpha rese",
+    "summary": "micro1 is engaging Quantitative Rates Researchers to contribute to a leading investment bank’s algorithmic trading platform project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26037,7 +26152,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/d6e056af-2b3b-4e7c-bfac-4da0c473f551",
     "externalId": "d6e056af-2b3b-4e7c-bfac-4da0c473f551",
-    "summary": "micro1 is engaging Radiologists to take part in a project for a healthcare technology customer. In this role, you'll use your clinical judgment to help train next-generation AI systems. You'll review AI responses to real-world imaging requests from clinicians and the public,…",
+    "summary": "radiology, diagnostic imaging, clinical decision-making, medical content evaluation, analytical skills, attention to detail, critical thinking, clear communication, ai training support",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -26056,7 +26171,7 @@
     "posted": "2026-10-09",
     "url": "https://jobs.micro1.ai/post/3fee8e97-5dce-42bd-a8a1-68133f04449a",
     "externalId": "3fee8e97-5dce-42bd-a8a1-68133f04449a",
-    "summary": "interest rate swaps trading, swaptions trading, treasury futures trading, repo trading, sofr/eurodollar trading, algorithmic trading, systematic trading, rates market structure knowledge, trading risk management, quantitative strategy evaluation, written communication, verbal com",
+    "summary": "micro1 is engaging experienced Rates traders to participate in a cutting-edge AI-driven project for a leading investment bank’s algorithmic trading desk. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26152,7 +26267,7 @@
     "posted": "2026-10-07",
     "url": "https://jobs.micro1.ai/post/479e1aa8-2d92-42b7-a77c-aa83369cece8",
     "externalId": "479e1aa8-2d92-42b7-a77c-aa83369cece8",
-    "summary": "Recruitment marketing, Project Management, Campaing performance monitoring",
+    "summary": "micro1 is looking for a Referral Partnerships Manager to onboard, engage, and grow our company referral partner network. You’ll build partner relationships, drive referral activity, and work with internal teams to ensure a smooth partner experience.",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -26171,7 +26286,7 @@
     "posted": "2026-10-08",
     "url": "https://jobs.micro1.ai/post/c25ab1f0-c287-4061-b30b-e13c32372fc2",
     "externalId": "c25ab1f0-c287-4061-b30b-e13c32372fc2",
-    "summary": "inpatient clinical expertise, clinical documentation review, annotation of medical records, nursing judgment, evaluation of ai-generated clinical outputs, attention to detail, written and verbal communication, feedback provision, knowledge of inpatient workflows, collaboration wi",
+    "summary": "micro1 is engaging Registered Nurses to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your inpatient clinical expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26210,7 +26325,7 @@
     "posted": "2026-12-05",
     "url": "https://jobs.micro1.ai/post/18d9175c-50bc-4a35-9ad5-a8e508dcedf2",
     "externalId": "18d9175c-50bc-4a35-9ad5-a8e508dcedf2",
-    "summary": "micro1 is engaging Regulatory Affairs Specialists to contribute to a customer's project focused on AI innovation in regulatory documentation. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and…",
+    "summary": "regulatory affairs, clinical documentation review, ich guidelines, ctd/ectd structure, written communication, critical thinking, regulatory submissions, health authority interactions, attention to detail, remote collaboration",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -26229,7 +26344,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/9aefedea-c430-4791-a229-0266c300bcbb",
     "externalId": "9aefedea-c430-4791-a229-0266c300bcbb",
-    "summary": "mental health expertise, content review, empathy, written communication, verbal communication, cultural sensitivity, critical thinking, remote collaboration tools, attention to detail, ethical practice",
+    "summary": "We are seeking Licensed Behavioral Health Clinicians to contribute to a client initiative centered on assessing AI-generated therapy session summaries and clinical records. Drawing on your hands-on experience in patient care, you will evaluate the clinical soundness of AI…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -26344,7 +26459,7 @@
     "posted": "2026-11-20",
     "url": "https://jobs.micro1.ai/post/62dcfd2e-e321-47c9-9e5c-450b29adf67f",
     "externalId": "62dcfd2e-e321-47c9-9e5c-450b29adf67f",
-    "summary": "micro1 is engaging Retail Customer Support Specialists to contribute to a customer's project focused on elevating the customer experience in retail service interactions. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape…",
+    "summary": "retail customer support, order and return process knowledge, complaint resolution, data annotation, documentation, written communication, verbal communication, attention to detail, adaptability to technology, remote work",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -26422,7 +26537,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/d32b756d-1ee0-48e1-b49d-700ffd50844d",
     "externalId": "d32b756d-1ee0-48e1-b49d-700ffd50844d",
-    "summary": "clinical reasoning, rheumatology clinical expertise, autoimmune and inflammatory disease management, evidence-based medicine, medical data review, clinical documentation, diagnostic imaging interpretation, knowledge of clinical guidelines (e.g., biologics, dmards, immunosuppressa",
+    "summary": "micro1 is engaging Rheumatologists to take part in a project for a healthcare technology customer. In this role, you'll use your clinical expertise to help train next-generation AI systems. You'll review AI-generated medical content and provide expert feedback, ensuring…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -26441,7 +26556,7 @@
     "posted": "2026-11-21",
     "url": "https://jobs.micro1.ai/post/b9160cd0-6896-4788-9935-596c225594b7",
     "externalId": "b9160cd0-6896-4788-9935-596c225594b7",
-    "summary": "robotics hardware, sensor platforms, data annotation, python, data validation, quality assurance, technical documentation, data curation, problem-solving, attention to detail, written communication, verbal communication, adaptability, data preprocessing, simulation environments",
+    "summary": "micro1 is engaging Robotics Data Collection Specialists to contribute to a cutting-edge robotics project for a leading customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -26480,7 +26595,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/6f83d131-cbf2-4817-a66f-99e05104eb47",
     "externalId": "6f83d131-cbf2-4817-a66f-99e05104eb47",
-    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired (As long as you're active)",
+    "summary": "Rust, DevOps",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26499,7 +26614,7 @@
     "posted": "2026-10-06",
     "url": "https://jobs.micro1.ai/post/9a648ee0-2d83-4453-89f5-19df3deb295c",
     "externalId": "9a648ee0-2d83-4453-89f5-19df3deb295c",
-    "summary": "SaaS, Software as a Service, NDA, MSA, DPA, Non-disclosure agreement",
+    "summary": "Job Summary: We are seeking seasoned SaaS Contracts Counsels for a part-time role at the forefront of legal AI. This opportunity is for elite lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who have…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26571,7 +26686,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -26580,7 +26695,8 @@
     "externalId": "f5dc654e-c2b8-426e-b269-31fde15a1e65",
     "summary": "Lathe and bench work in borosilicate and quartz, Reading customer sketches, design for manufacture and quoting, Annealing - inspection - glass-to-metal or graded seals",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-scientist-natural-sweetener-discovery-131b694b-e7e3-439d-a097-3",
@@ -26597,7 +26713,7 @@
     "posted": "2026-11-26",
     "url": "https://jobs.micro1.ai/post/131b694b-e7e3-439d-a097-39ed17a4045c",
     "externalId": "131b694b-e7e3-439d-a097-39ed17a4045c",
-    "summary": "micro1 is engaging Scientist (Natural Sweetener Discovery) professionals to participate in a high-impact customer project focused on the identification of naturally derived sweeteners. In this role, you'll apply your expertise to help train next-generation AI systems. Your…",
+    "summary": "natural product discovery, computational chemistry, cheminformatics, molecular modeling, high-throughput screening, structure elucidation, data annotation, dataset curation, scientific communication, collaborative teamwork",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -26629,7 +26745,7 @@
       "tech"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -26638,7 +26754,8 @@
     "externalId": "1c418fa2-c6b7-4b6c-8914-324ffab753c2",
     "summary": "SEM defect review and classification, Yield analysis and excursion / lot-hold decisions, Wafer sort and test floor data",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-senior-accountant-expert-5a5f50f0-b43a-4cdd-8ba4-b3bfe06dd8b6",
@@ -26705,7 +26822,7 @@
       "general"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 40,
@@ -26719,7 +26836,8 @@
       ]
     },
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-senior-aviation-maintenance-inspector-520ccd84-b67d-45cd-b1e4-3",
@@ -26736,7 +26854,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/520ccd84-b67d-45cd-b1e4-3fcadf357f73",
     "externalId": "520ccd84-b67d-45cd-b1e4-3fcadf357f73",
-    "summary": "FAA A&P Maintenance & Inspection, Borescope Engine Inspection, Aircraft Maintenance Manual & IPC Reading, Composite Structure Inspection, Approach Plate & Flight Ops Briefing",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26774,7 +26892,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/915f8f0e-567a-49c0-aa3a-f2f37f325644",
     "externalId": "915f8f0e-567a-49c0-aa3a-f2f37f325644",
-    "summary": "manuscript editing, line editing, copyediting, editorial feedback, narrative structure analysis, english grammar, literary style, content restructuring, editorial guidelines development, remote collaboration, written communication, verbal communication, quality control, stakehold",
+    "summary": "micro1 is engaging Senior Book Editors to contribute their expertise to a dynamic customer project focused on elevating editorial standards across diverse manuscripts. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -26793,7 +26911,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/fb90c558-6459-4695-aea3-9a5959526f67",
     "externalId": "fb90c558-6459-4695-aea3-9a5959526f67",
-    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
+    "summary": "Air Cargo Claims, Custody Determination, Parcel Delivery Disputes, Release Rules, Freight Documentation, Liability Assessment",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26832,7 +26950,7 @@
     "posted": "2026-10-28",
     "url": "https://jobs.micro1.ai/post/99276d85-ae7f-4778-8833-0cf33210b973",
     "externalId": "99276d85-ae7f-4778-8833-0cf33210b973",
-    "summary": "Schedule: Flexible-you choose the hours and days you work, including weekends if desired",
+    "summary": "Special investigations and staged-loss, fraud detection from claim evidence",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -26851,7 +26969,7 @@
     "posted": "2026-11-12",
     "url": "https://jobs.micro1.ai/post/4ea412b2-4f96-4e39-8d18-3f1d28a53fd8",
     "externalId": "4ea412b2-4f96-4e39-8d18-3f1d28a53fd8",
-    "summary": "micro1 is looking for experienced Senior Commercial Underwriters to support a customer project requiring expertise in commercial insurance risk assessment, pricing, and quoting.",
+    "summary": "commercial insurance underwriting, risk assessment, insurance pricing and quoting, coverage evaluation, loss history analysis",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -26957,7 +27075,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/397c7dd8-62cd-4068-a572-7addcd8a5fb2",
     "externalId": "397c7dd8-62cd-4068-a572-7addcd8a5fb2",
-    "summary": "IPC 610 & IPC 620 Inspection, PCB CAM & Gerber Review, SMT/AOI Defect Analysis, Counterfeit Parts Detection (AS6081), Semiconductor Package Inspection (C SAM and X ray)",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -26976,7 +27094,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/36d86bb0-b201-4d57-88e3-9fb0ff9fa8f6",
     "externalId": "36d86bb0-b201-4d57-88e3-9fb0ff9fa8f6",
-    "summary": "Electrical Schematic Reading, Hydraulic & Pneumatic Diagrams, PLC & Industrial Controls Troubleshooting, HVAC/Elevator/Heavy Equipment Service, Equipment Fault Diagnosis",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27072,7 +27190,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/fd986cf9-2c5e-4945-ba63-da6b5b9e06d4",
     "externalId": "fd986cf9-2c5e-4945-ba63-da6b5b9e06d4",
-    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
+    "summary": "Auto Liability, Comparative Fault Determination, Property & Catastrophe Damage Assessment, Contents Identification",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27091,7 +27209,7 @@
     "posted": "2026-10-28",
     "url": "https://jobs.micro1.ai/post/8d2f7ffc-121b-46a2-aef6-fcd1b53f96ff",
     "externalId": "8d2f7ffc-121b-46a2-aef6-fcd1b53f96ff",
-    "summary": "micro1 is seeking experienced Senior Intelligence Analysts to contribute their expertise to an AI training and evaluation project focused on national security, intelligence analysis, and government decision-making. We are particularly interested in professionals with current…",
+    "summary": "intelligence analysis, threat assessment, analytical reasoning, source evaluation, critical thinking",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -27110,7 +27228,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/0407022a-eead-4195-95b1-fa8c7682b5d8",
     "externalId": "0407022a-eead-4195-95b1-fa8c7682b5d8",
-    "summary": "Machining Drawing & GD&T Reading, CNC Setup & Programming, Construction Plan Sheet Reading, Drilling & Mine Plan Interpretation, Fire & Building Plan Review",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27129,7 +27247,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/dc341efb-fab5-4d87-8916-e0f6fdb283fa",
     "externalId": "dc341efb-fab5-4d87-8916-e0f6fdb283fa",
-    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
+    "summary": "Container & Cargo Condition Survey, Draft Survey & Cargo Quantity Determination, Marine Survey Reporting & Standards",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27186,7 +27304,7 @@
     "posted": "2026-09-29",
     "url": "https://jobs.micro1.ai/post/acdf36e4-73a7-48a6-86e6-68a8d26d8cfe",
     "externalId": "acdf36e4-73a7-48a6-86e6-68a8d26d8cfe",
-    "summary": "Metallographic Microstructure Evaluation, Heat Treatment Acceptance (AMS 2750, ASTM E112), Weld Macro Etch & CWI Acceptance, Coating Inspection (NACE/AMPP, SSPC), Additive Manufacturing (LPBF) Defect Disposition",
+    "summary": "Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27361,7 +27479,7 @@
     "posted": "2026-11-26",
     "url": "https://jobs.micro1.ai/post/b98b37ac-2973-4d90-97cb-673fc91d8eb9",
     "externalId": "b98b37ac-2973-4d90-97cb-673fc91d8eb9",
-    "summary": "micro1 is engaging Senior Tax Reviewers to contribute to a customer's tax technology project focused on advancing AI capabilities in the field of individual tax. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
+    "summary": "Tax Return, Form 1040, Internal Revenue Service, Tax Review",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -27400,7 +27518,7 @@
     "posted": "2026-10-28",
     "url": "https://jobs.micro1.ai/post/cc9ebbec-5710-47cb-a503-d3ee95cc691a",
     "externalId": "cc9ebbec-5710-47cb-a503-d3ee95cc691a",
-    "summary": "Schedule: Flexible-you choose the hours and days you work, including weekends if desired",
+    "summary": "Auto damage estimating, Vehicle condition and damage inspection, Accident quality auditing",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -27414,12 +27532,10 @@
     "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
-    "payMin": 35,
-    "payMax": 50,
     "posted": "2026-07-08",
     "url": "https://jobs.micro1.ai/post/f013d7ae-8c68-4316-a2a9-fd5bf4a8bc37",
     "externalId": "f013d7ae-8c68-4316-a2a9-fd5bf4a8bc37",
-    "summary": "Webflow, CSS, JavaScript, HTML",
+    "summary": "Join our team as a Senior Webflow Developer and drive the creation of visually stunning, interactive, and high-converting web experiences. You will play a pivotal role in translating design concepts into seamless, responsive Webflow sites, with a strong focus on performance,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -27482,7 +27598,7 @@
     "posted": "2026-11-30",
     "url": "https://jobs.micro1.ai/post/49f8dcd8-ebf2-4608-a9c3-0b63b20e3df5",
     "externalId": "49f8dcd8-ebf2-4608-a9c3-0b63b20e3df5",
-    "summary": "micro1 is engaging Simulation Engineers, Physics Calibration & Sim-to-Real Validation experts to participate in a customer project focused on advanced simulation and artificial intelligence training. In this role, you'll apply your expertise to help train next-generation AI…",
+    "summary": "python, c++, isaac sim, gazebo, mujoco, pybullet, unity, unreal engine, urdf, mjcf, usd, sdf, robot modeling, rigid body dynamics, contact modeling, control systems, sensor simulation, empirical data analysis, robotics, mechanical engineering, mechatronics, simulation calibration",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -27502,7 +27618,7 @@
     "posted": "2026-10-03",
     "url": "https://jobs.micro1.ai/post/333fddbb-5e71-406c-aa0c-e88d0a33b538",
     "externalId": "333fddbb-5e71-406c-aa0c-e88d0a33b538",
-    "summary": "isaac sim, gazebo, mujoco, unity, unreal, pybullet, 3d modeling, cad, environment design, physics simulation, rigid body dynamics, material properties, simulation troubleshooting, collaboration with scientists, attention to detail",
+    "summary": "micro1 is engaging Simulation Experts — Real-to-Sim 3D Environments & Assets to contribute to a customer’s project focused on advanced simulation and artificial intelligence training. In this role, you'll apply your expertise to help train next-generation AI systems. Your…",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -27542,7 +27658,7 @@
     "posted": "2026-08-20",
     "url": "https://jobs.micro1.ai/post/8944ed79-063d-43e2-a244-bd3185fbfb43",
     "externalId": "8944ed79-063d-43e2-a244-bd3185fbfb43",
-    "summary": "Get paid from home in this fully remote opportunity by recording your everyday household chores with your cellphone. Simply film your normal daily activities from a first-person point of view and earn money.",
+    "summary": "Household Task, Attention to detail, Video Recording, Smartphone",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -27659,7 +27775,7 @@
     "posted": "2026-12-06",
     "url": "https://jobs.micro1.ai/post/791239c6-d495-4ad0-bbce-d07bd41bfc73",
     "externalId": "791239c6-d495-4ad0-bbce-d07bd41bfc73",
-    "summary": "Job Summary: In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your professional experience in helping…",
+    "summary": "case management, confidentiality, critical thinking, written communication, verbal communication",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -27754,7 +27870,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/900aaacc-103e-4774-98c8-a359124611d8",
     "externalId": "900aaacc-103e-4774-98c8-a359124611d8",
-    "summary": "system design, api development, software architecture, technical documentation review, production migration, professional written english, attention to detail, feedback delivery",
+    "summary": "We are looking for experienced Software Engineers, Software Architects, and Technical Leads to review AI-generated professional documents, spreadsheets, and presentations.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -27773,7 +27889,7 @@
     "posted": "2026-11-10",
     "url": "https://jobs.micro1.ai/post/f773a48d-1b5f-4bb6-8b56-a6d72f3fb9c5",
     "externalId": "f773a48d-1b5f-4bb6-8b56-a6d72f3fb9c5",
-    "summary": "micro1 is engaging Software Engineer — Open Source Contributions experts to participate in an impactful customer project focused on high-quality, open source software development. In this role, you'll apply your expertise to help train next-generation AI systems. Your work…",
+    "summary": "Python3, JAVA, Rust, Algorithms, Basics C++, Typescript, bug fixing, feature implementation, codebase refactoring, performance optimization",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -27792,7 +27908,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/e5a0105a-1535-4ea8-97ff-d6ff43441e42",
     "externalId": "e5a0105a-1535-4ea8-97ff-d6ff43441e42",
-    "summary": "You’ll need: Hands-on expertise in at least one of Python, Java, Rust, Go, C++, or TypeScript",
+    "summary": "Python3, JAVA, Rust, Algorithms, Basics C++, Typescript, bug fixing, feature implementation, codebase refactoring, performance optimization",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -27972,7 +28088,7 @@
       "design"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 20,
     "payMax": 60,
@@ -27981,7 +28097,8 @@
     "externalId": "5102a3a2-6a92-4464-a9f9-22fcc7bce5b7",
     "summary": "Visual grading to published rules (NLGA - WWPA - SPIB - WCLIB), Lumber defect identification and grade limits (knots - wane - checks - shake - warp), Grade stamping, grade recovery and QC",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-solar2d-game-developer-7f66e2a9-5b44-4fef-8d96-6c053a75b771",
@@ -28041,7 +28158,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/077f11f6-9326-483c-be15-bdfd37544daa",
     "externalId": "077f11f6-9326-483c-be15-bdfd37544daa",
-    "summary": "micro1 is engaging Spanish Language Experts (LATAM) to participate in a dynamic project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality,…",
+    "summary": "LATAM Spanish, Dialect, Linguistics, Transcription, Spanish Teaching",
     "countries": {
       "allow": [
         "MX"
@@ -28067,7 +28184,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/909317e2-a084-453a-8e79-9670d891b1cd",
     "externalId": "909317e2-a084-453a-8e79-9670d891b1cd",
-    "summary": "micro1 is engaging Spanish Language Experts (Mexico) to contribute to an impactful customer project. In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world…",
+    "summary": "Mexican Spanish, Dialect, Linguistics, Transcription, Spanish Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28088,7 +28205,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/efc79050-7290-4a01-b946-e245bda8be47",
     "externalId": "efc79050-7290-4a01-b946-e245bda8be47",
-    "summary": "micro1 is engaging Spanish Language Experts (Spain) to contribute to an impactful customer project. In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world…",
+    "summary": "Spanish, Dialect, Linguistics, Transcription, Spanish Teaching",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28128,7 +28245,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/3afa60e3-4c33-4a5c-b6af-ca18270cc5b7",
     "externalId": "3afa60e3-4c33-4a5c-b6af-ca18270cc5b7",
-    "summary": "micro1 is seeking current or former Special Operations Forces (SOF) personnel to contribute to an AI development project focused on military operations, tactical decision-making, and operational realism.",
+    "summary": "tactical operations expertise, mission planning, military tactics and procedures, operational realism assessment, written communication, rules of engagement (roe) knowledge, law of armed conflict (loac) knowledge, scenario evaluation, combat experience, analytical thinking",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -28147,7 +28264,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/4010d2c5-4a3d-41fe-9e33-28bc218626e5",
     "externalId": "4010d2c5-4a3d-41fe-9e33-28bc218626e5",
-    "summary": "Python, React, JavaScript, JAVA, Node.js, Rust, GoLang, Typescript",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired as long as there is activity.",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -28186,7 +28303,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/bdcfd879-f217-41d0-a385-f9da1e2963fa",
     "externalId": "bdcfd879-f217-41d0-a385-f9da1e2963fa",
-    "summary": "Commitment: 12-15 hours per week, flexible around your schedule, part-time, project-based",
+    "summary": "Social Security Disability, SSDI, SSI, Medicaid, SNAP, TANF, Unemployment Insurance, POMS",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28205,7 +28322,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/1026fd6e-e68b-451a-8566-32fc20810231",
     "externalId": "1026fd6e-e68b-451a-8566-32fc20810231",
-    "summary": "Commitment: 12-15 hours per week, flexible around your schedule, part-time, project-based",
+    "summary": "Conflict Resolution, Discrimination Complaints, Position Classification, Equal Employment Opportunity, Complaint Resolution, Progressive Discipline",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28224,7 +28341,7 @@
     "posted": "2026-12-01",
     "url": "https://jobs.micro1.ai/post/8e4cfcd7-6c09-492d-97d2-77d241364948",
     "externalId": "8e4cfcd7-6c09-492d-97d2-77d241364948",
-    "summary": "Commitment: 12-15 hours per week, flexible around your schedule, part-time, project-based",
+    "summary": "Contract Negotiation, Proposal Evaluation, Public Procurement, Government Contracting, Contract Administration, Bid Evaluation, RFP",
     "countries": {
       "allow": [
         "US"
@@ -28248,7 +28365,7 @@
     "posted": "2026-09-16",
     "url": "https://jobs.micro1.ai/post/f7ff5f2a-cbff-4e3d-ad83-1019155c246a",
     "externalId": "f7ff5f2a-cbff-4e3d-ad83-1019155c246a",
-    "summary": "Data cleaning and preparation (dirty data), Basic descriptive and inferential statistics, Programming in Python or R for analysis, Data visualization, Communicating findings to a non-technical audience",
+    "summary": "micro1 is selecting Statistician to contribute expert knowledge to a customer project focused on advancing data-driven solutions. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28288,7 +28405,7 @@
     "posted": "2026-11-16",
     "url": "https://jobs.micro1.ai/post/366e3893-3656-4be7-8c6b-c236447b45b3",
     "externalId": "366e3893-3656-4be7-8c6b-c236447b45b3",
-    "summary": "Biology",
+    "summary": "Schedule: Flexible—you choose the hours and days you work, including weekends if desired",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28432,7 +28549,7 @@
     "posted": "2026-11-12",
     "url": "https://jobs.micro1.ai/post/aebcf88d-8858-4812-a239-2e90a8eb8def",
     "externalId": "aebcf88d-8858-4812-a239-2e90a8eb8def",
-    "summary": "micro1 is engaging Student Loan Counselor/Advisors to contribute their expertise to a project supporting a customer’s needs in federal student loan servicing. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models…",
+    "summary": "Federal student loan knowledge, Repayment plans, Forgiveness and relief programs, Attention to detail, Remote work self-management",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -28451,7 +28568,7 @@
     "posted": "2026-11-11",
     "url": "https://jobs.micro1.ai/post/d5ae2349-5b7b-48a7-93e2-b7cfa8d1d29d",
     "externalId": "d5ae2349-5b7b-48a7-93e2-b7cfa8d1d29d",
-    "summary": "micro1 is engaging Student Loan Servicing Specialists to contribute their expertise to a project supporting a customer’s needs in federal student loan servicing. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how…",
+    "summary": "Federal loan types, Repayment plans and current rules, PSLF payment counts, Deferment and forbearance, Delinquency and default, Servicing problems",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-08"
   },
@@ -28530,7 +28647,7 @@
     "posted": "2026-11-22",
     "url": "https://jobs.micro1.ai/post/184ab02e-aa21-49dc-b8de-65ba59d06327",
     "externalId": "184ab02e-aa21-49dc-b8de-65ba59d06327",
-    "summary": "Join micro1 as a Talent Support Specialist and serve as a primary point of contact for incoming and onboarded experts.",
+    "summary": "Large Scale Onboarding, Talent Ops, Talent Operations",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28609,7 +28726,7 @@
     "posted": "2026-11-23",
     "url": "https://jobs.micro1.ai/post/433a031d-e683-4547-8695-738f1a43871d",
     "externalId": "433a031d-e683-4547-8695-738f1a43871d",
-    "summary": "individual income tax preparation (form 1040), tax law expertise (ty2025 rules), complex return preparation (schedule c, k-1s, investments, credits), federal tax computation and analysis, written communication (clarity, objectivity, reproducibility)",
+    "summary": "micro1 is engaging Enrolled Agents and CPAs who actively prepare individual returns to participate in a project supporting a customer. In this role, you’ll apply your hands-on preparation expertise to help train next-generation AI systems. Your work will shape how models…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28692,7 +28809,7 @@
     "posted": "2026-12-06",
     "url": "https://jobs.micro1.ai/post/748d27b9-24ae-40a0-bea5-4d1d413e0e73",
     "externalId": "748d27b9-24ae-40a0-bea5-4d1d413e0e73",
-    "summary": "Job Summary: In this role, you’ll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required. Your classroom and professional knowledge…",
+    "summary": "lesson plan evaluation, curriculum design, assessment writing, written communication, verbal communication",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28712,7 +28829,7 @@
     "posted": "2026-11-30",
     "url": "https://jobs.micro1.ai/post/df20552c-d5c4-4d4b-a3bc-7b2659e77fc4",
     "externalId": "df20552c-d5c4-4d4b-a3bc-7b2659e77fc4",
-    "summary": "micro1 is engaging Technical 3D Artists to contribute to a customer's project focused on advanced simulation and artificial intelligence training. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
+    "summary": "3d modeling, pbr materials, uv mapping, asset optimization, blender, maya, 3ds max, solidworks, fusion 360, unity, unreal engine, isaac sim, gazebo, omniverse, usd (universal scene description), fbx, gltf, urdf, cad, environment design, real-time engines, simulation platforms, ri",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28723,7 +28840,7 @@
     "categories": [
       "general"
     ],
-    "english": "unknown",
+    "english": "written",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 25,
@@ -28731,7 +28848,7 @@
     "posted": "2026-12-04",
     "url": "https://jobs.micro1.ai/post/1122cd88-bdf7-4289-951d-c5ce2fd67e0f",
     "externalId": "1122cd88-bdf7-4289-951d-c5ce2fd67e0f",
-    "summary": "technical recruiting, talent acquisition, software engineering domain knowledge, candidate screening, analytical thinking, attention to detail, written communication, profile evaluation, technology stack assessment, quality assurance",
+    "summary": "micro1 is engaging Technical Recruiters and Talent Acquisition Specialists to contribute their expertise to a dynamic project for a valued customer. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn,…",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28750,7 +28867,7 @@
     "posted": "2026-11-20",
     "url": "https://jobs.micro1.ai/post/8530dd0e-d167-4c96-9f90-afc9d089a796",
     "externalId": "8530dd0e-d167-4c96-9f90-afc9d089a796",
-    "summary": "micro1 is engaging Telecommunications Customer Support Specialists to contribute their expertise to a customer's project focused on elevating client interaction and satisfaction within the telecommunications sector. In this role, you'll apply your expertise to help train…",
+    "summary": "telecommunications customer support, troubleshooting, written communication, verbal communication, help documentation creation, analytical thinking, problem-solving, voip, mobile networks, broadband services, user experience improvement, process improvement, providing constructiv",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28823,7 +28940,7 @@
     "categories": [
       "law"
     ],
-    "english": "fluent",
+    "english": "unknown",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 75,
@@ -28831,7 +28948,7 @@
     "posted": "2026-11-27",
     "url": "https://jobs.micro1.ai/post/a8a0b814-85d6-413e-9da9-1efc8a4f9576",
     "externalId": "a8a0b814-85d6-413e-9da9-1efc8a4f9576",
-    "summary": "We are seeking seasoned in-house transactional attorneys for a part-time role at the forefront of legal AI. This opportunity is for experienced lawyers who want to help shape how advanced AI is trained, evaluated, and applied in real-world legal work, especially those who…",
+    "summary": "Contract Drafting, Contract Redlining, Contract Negotiation, NDA's, MSA's, DPA's",
     "firstSeen": "2026-11-30",
     "lastSeen": "2026-12-08"
   },
@@ -28869,7 +28986,7 @@
     "posted": "2026-12-02",
     "url": "https://jobs.micro1.ai/post/57cf5d76-733c-46c9-a6b9-0a6457ec775f",
     "externalId": "57cf5d76-733c-46c9-a6b9-0a6457ec775f",
-    "summary": "micro1 is engaging Travel Agents to contribute to a customer's project focused on advancing AI technologies. In this role, you'll use your travel industry experience to help train next-generation AI systems. Your work will help AI models better understand and handle everyday…",
+    "summary": "Communication, Customer Service, Travel Planning, Booking & Reservations, Sales, Product Recommendations",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
@@ -28888,7 +29005,7 @@
     "posted": "2026-11-18",
     "url": "https://jobs.micro1.ai/post/33e8cb50-49fd-4fb9-996c-0b2d1744e069",
     "externalId": "33e8cb50-49fd-4fb9-996c-0b2d1744e069",
-    "summary": "Travel Booking, Customer Experience, Itinerary Planning, Reservations",
+    "summary": "micro1 is engaging Travel Operations Specialists to contribute expertise to a customer's project focused on delivering exceptional travel support and solutions. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models…",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28929,7 +29046,7 @@
     "posted": "2026-11-15",
     "url": "https://jobs.micro1.ai/post/6c5c8f87-fcbd-4535-b954-44d66eaff075",
     "externalId": "6c5c8f87-fcbd-4535-b954-44d66eaff075",
-    "summary": "micro1 is engaging experienced Unreal Engine Developers to contribute their technical expertise to a customer project focused on training next-generation AI systems. In this role, you'll apply your hands-on game development and C++ programming experience to help improve how…",
+    "summary": "unreal engine, c++, blueprints, gameplay systems development, debugging, optimization, technical communication, problem-solving, portfolio development, unreal editor for fortnite (uefn), verse programming, technical documentation",
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-12-08"
   },
@@ -28968,7 +29085,7 @@
     "posted": "2026-10-22",
     "url": "https://jobs.micro1.ai/post/eacb1c2b-82a3-4395-87cb-168ccf8adcf8",
     "externalId": "eacb1c2b-82a3-4395-87cb-168ccf8adcf8",
-    "summary": "micro1 is looking for experienced US-based macroeconomists and macro strategists to support a new project focused on US economic data, monetary policy, and financial market analysis.",
+    "summary": "macroeconomic analysis, economic data interpretation, monetary policy analysis, federal reserve policy analysis, treasury yield curve analysis, bea/bls data familiarity, historical economic dataset management, fixed income research, analytical skills, research skills",
     "countries": {
       "allow": [
         "US"
@@ -29161,7 +29278,7 @@
     "posted": "2026-11-17",
     "url": "https://jobs.micro1.ai/post/f6225bb8-4009-4135-8c21-8ae5db9b9324",
     "externalId": "f6225bb8-4009-4135-8c21-8ae5db9b9324",
-    "summary": "military operations expertise, operational planning, tactical decision-making, risk assessment, military doctrine knowledge, critical thinking, analytical skills, written communication, scenario development and evaluation, military training material development, ai model evaluati",
+    "summary": "micro1 is engaging U.S. military veterans with combat, defense, and operational backgrounds to contribute to a high-impact customer project focused on military operations, defense strategies, and operational decision-making. In this role, you'll apply your expertise to help…",
     "countries": {
       "allow": [
         "US"
@@ -29185,7 +29302,7 @@
     "posted": "2026-11-17",
     "url": "https://jobs.micro1.ai/post/a9390089-b803-4bb8-b331-464dbee77842",
     "externalId": "a9390089-b803-4bb8-b331-464dbee77842",
-    "summary": "military intelligence analysis, threat assessment, operational planning, analytical methodologies, critical thinking, analytical writing, intelligence scenario development, evaluating ai-generated content, handling incomplete or conflicting information, feedback documentation, si",
+    "summary": "micro1 is engaging U.S. military veterans with intelligence backgrounds to contribute to a high-impact customer project focused on evaluating intelligence analysis, operational reasoning, and military decision-making. In this role, you'll apply your expertise to help train…",
     "countries": {
       "allow": [
         "US"
@@ -29209,7 +29326,7 @@
     "posted": "2026-11-17",
     "url": "https://jobs.micro1.ai/post/c192a6ae-864f-4e73-8bcb-011061f60eb3",
     "externalId": "c192a6ae-864f-4e73-8bcb-011061f60eb3",
-    "summary": "military law, operational law, international humanitarian law, legal analysis, human rights law, law of armed conflict (loac), rules of engagement (roe), legal writing, scenario evaluation, critical thinking",
+    "summary": "micro1 is engaging U.S. military veterans with expertise in military law, operational law, and human rights to contribute to a high-impact customer project addressing legal and ethical considerations in military operations, armed conflict, and security-related activities. In…",
     "countries": {
       "allow": [
         "US"
@@ -29233,7 +29350,7 @@
     "posted": "2026-11-17",
     "url": "https://jobs.micro1.ai/post/b3a3b6bc-ce14-4231-84c2-94a836311a42",
     "externalId": "b3a3b6bc-ce14-4231-84c2-94a836311a42",
-    "summary": "analytical thinking, problem-solving, decision-making, constructive feedback, written communication, remote collaboration, scenario development, attention to detail, digital literacy, independent work",
+    "summary": "micro1 is launching a dedicated Veterans Program, inviting U.S. military veterans from all professional backgrounds to contribute their knowledge and real-world experience to high-impact AI projects. Whether your experience is in combat, intelligence, technology, logistics,…",
     "countries": {
       "allow": [
         "US"
@@ -29257,7 +29374,7 @@
     "posted": "2026-10-12",
     "url": "https://jobs.micro1.ai/post/2582f414-1be9-4ac0-9375-01d2f3187217",
     "externalId": "2582f414-1be9-4ac0-9375-01d2f3187217",
-    "summary": "micro1 is looking for VA-accredited Veterans Service Officers to help evaluate and improve AI systems on veterans benefits topics. You’ll use your claims experience to check that questions sound like real veterans and families, and that answers are correct and useful.…",
+    "summary": "Claims, Accreditation, Compensation, Survivors, Appeals",
     "countries": {
       "allow": [
         "US"
@@ -29413,7 +29530,7 @@
     "posted": "2026-06-10",
     "url": "https://jobs.micro1.ai/post/25977272-dca9-4b3a-a676-51bdfeae0a3d",
     "externalId": "25977272-dca9-4b3a-a676-51bdfeae0a3d",
-    "summary": "Argentina, Bahamas, Barbados, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Jamaica, Mexico, Panama, Peru, Ecuador, Paraguay, Honduras, Uruguay.",
+    "summary": "attention to detail, data annotation, household tasks, video recording",
     "countries": {
       "allow": [
         "MX"
@@ -29560,7 +29677,7 @@
       "design"
     ],
     "english": "unknown",
-    "status": "open",
+    "status": "closed",
     "source": "micro1-portal",
     "payMin": 21,
     "payMax": 45,
@@ -29569,7 +29686,8 @@
     "externalId": "e4103061-f0e7-49a2-8fb2-e1a81e762cd0",
     "summary": "image evaluation, visual content, imagen editing, constructive feedback",
     "firstSeen": "2026-11-23",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-08",
+    "closedAt": "2026-12-08"
   },
   {
     "id": "micro1-visual-creative-expert-84317e04-23ca-41b5-8df8-87f7557f0541",
@@ -29645,7 +29763,7 @@
     "posted": "2026-10-24",
     "url": "https://jobs.micro1.ai/post/fdc2913f-8c00-4a0e-b4dc-9cd9c500dd05",
     "externalId": "fdc2913f-8c00-4a0e-b4dc-9cd9c500dd05",
-    "summary": "micro1 is seeking current or former military Weapons Systems Operators to contribute to an AI development project focused on military operations, weapons employment, and tactical decision-making. You'll use your firsthand operational experience to evaluate AI-generated…",
+    "summary": "weapons systems operation, air defense systems, missile systems, naval combat systems, tactical aviation, scenario evaluation, operational realism assessment, rules of engagement (roe) knowledge, law of armed conflict (loac) knowledge, technical report writing, military operation",
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-12-08"
   },
@@ -29676,7 +29794,7 @@
     "categories": [
       "tech"
     ],
-    "english": "unknown",
+    "english": "fluent",
     "status": "open",
     "source": "micro1-portal",
     "payMin": 60,
@@ -29684,7 +29802,7 @@
     "posted": "2026-12-03",
     "url": "https://jobs.micro1.ai/post/eaee6e74-1609-46df-ad41-8ac0bf5f7bd7",
     "externalId": "eaee6e74-1609-46df-ad41-8ac0bf5f7bd7",
-    "summary": "claims, billing, invoicing, payment reconciliation, logistics, shipping, WMS, TMS, Backend, Python, Rust, Typescript, AI training",
+    "summary": "You'll need: Recent hands-on backend or full-stack work on claims, billing, logistics, or ecommerce systems, including integrations with ERPs, CRMs, payment providers, or carriers.",
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
   },
