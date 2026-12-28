@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16T04:53:32.272Z",
-  "total": 1651,
-  "open": 807,
+  "date": "2026-12-28T21:14:59.780Z",
+  "total": 1693,
+  "open": 731,
   "sources": [
-    "✓ micro1-portal: 405 open (34 new), 39 closed",
+    "✓ micro1-portal: 329 open (42 new), 128 closed",
     "✗ xai-greenhouse: HTTP 404 https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true {\"status\":404,\"error\":\"Job not found\"} — previous data kept",
     "✗ appen-lever: source returned 0 jobs — previous data kept",
     "✗ mercor-listings: HTTP 403 https://aws.api.mercor.com/work/listings-explore-page <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no- — previous data kept"
